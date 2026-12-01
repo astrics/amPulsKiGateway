@@ -158,10 +158,14 @@ def compact_result(saved):
     keywords = {code_number(keyword) for keyword in saved["keywords"]}
     if len(codes) != len(matches) or set(codes) != keywords:
         raise ValueError("Gateway returned mismatched or duplicate codes")
-    return {
+    result = {
         "codes": codes,
         "review": bool(saved.get("needsReview") or saved.get("validationWarnings")),
     }
+    for field in ("processingMs", "analyzedAt", "candidateCodeIds", "validationWarnings"):
+        if field in saved:
+            result[field] = saved[field]
+    return result
 
 
 def manual_result(rules, row):

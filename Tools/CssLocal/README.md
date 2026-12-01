@@ -1,5 +1,44 @@
 # CSS-SAV-Verarbeitung auf ASTRICSAI
 
+## Freigegebener Gesamtlauf ab 1. Dezember 2026
+
+Auf dem KI-PC die Original-SAVs unter `D:/AI/Data/CSS/Inbox` oder
+`D:/AI/Data/CSS/_done` bereitstellen. Die Dateien
+`manual-rules-20261201.json` und `october-results-20261201.json`
+direkt nach `D:/AI/Data/CSS` kopieren. Der aktuelle Ordner
+`Tools/CssLocal` enthält `Start-Gesamtlauf.cmd` und `run_all.py`.
+Bei laufendem Gateway-Profil `Gemma4_20Pilot` und geladenem Gemma
+`Start-Gesamtlauf.cmd` doppelklicken.
+
+Der Lauf nutzt ein eigenes Verzeichnis
+`D:/AI/Data/CSS/Runs/CSS-20261201`. Er kopiert die Originale aus Inbox
+und _done in seinen Eingang und prüft die Dateihashes. Dort entstehen:
+
+- `Inputs` mit dem fixierten Regelstand und den freigegebenen Oktober-Ergebnissen.
+- `css.sqlite3` mit Import und Ergebnissen sowie `manifest.json` mit den Eingabeprüfsummen.
+- `Logs` mit einem Protokoll je Start.
+- `Outbox` mit einer geprüften Ergebnis-SAV je Original.
+- `_done` mit den Kopien der vollständig exportierten Originale.
+- `summary.json` mit Abschlusszahlen und Dateiprüfsummen.
+
+Bei Unterbrechung denselben Starter erneut ausführen. Die Eingaben und
+der Gateway-Prompt werden beim Fortsetzen mit dem festgehaltenen Stand
+verglichen. Der Lauf verwendet den geprüften Prompt aus dem Oktober-v2-Test.
+Die alte Gesamtlauf-Datenbank und die Oktober-Testdatenbanken werden nur
+über ihre bereitgestellten Oktober-Ergebnisse genutzt.
+
+Die aktuelle Lieferung enthält 9’859 eindeutige auswertbare Aussagen.
+443 Oktober-Ergebnisse werden aus v2 übernommen und anhand der freigegebenen
+Textregeln aktualisiert. Die drei Nennungen `Rien à déclarer`, `ràs`
+und `Nix spezielles` erhalten 34/Neutral. Es verbleiben 1’398
+Regeltreffer und 8’018 Modellanfragen. Der Regelstand enthält 491 Regeln.
+
+Für einen vorbereitenden Import ohne Kodierung:
+
+```powershell
+py -3.12 Tools/CssLocal/run_all.py --prepare-only
+```
+
 Das Kommandozeilentool verarbeitet SAV-Dateien auf dem KI-Server. Es speichert
 Import und Kodierungen in `D:/AI/Data/CSS/css.sqlite3` und verwendet den
 CSS-Gateway auf demselben Rechner. Die API-Modellkennung im Profil und Runner

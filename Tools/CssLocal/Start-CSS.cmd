@@ -27,6 +27,7 @@ if /i "%~1"=="--check" (
     exit /b 0
 )
 if /i "%~1"=="--october-test" goto october_test
+if /i "%~1"=="--full-run" goto full_run
 set "CSS_RULES=%CSS_ROOT%\manual-rules.json"
 if not exist "%CSS_RULES%" set "CSS_RULES=%CSS_ROOT%\manual-rules-20261106.json"
 "%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0css_local.py" --root "%CSS_ROOT%" process-inbox --seed "%CSS_ROOT%\october-results.json" --rules "%CSS_RULES%" --prompt-key
@@ -39,6 +40,13 @@ exit /b %CSS_EXIT%
 "%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0test_october.py" --data "%CSS_ROOT%"
 set "CSS_EXIT=%ERRORLEVEL%"
 if not "%CSS_EXIT%"=="0" echo Oktober-Test unterbrochen. Exitcode: %CSS_EXIT%
+pause
+exit /b %CSS_EXIT%
+
+:full_run
+"%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0run_all.py" --data "%CSS_ROOT%"
+set "CSS_EXIT=%ERRORLEVEL%"
+if not "%CSS_EXIT%"=="0" echo Gesamtlauf unterbrochen. Exitcode: %CSS_EXIT%
 pause
 exit /b %CSS_EXIT%
 
