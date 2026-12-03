@@ -1,5 +1,14 @@
 # CSS-SAV-Verarbeitung auf ASTRICSAI
 
+Bei einem Verbindungsabbruch während der Kodierungsanfrage wird ausschließlich
+das gespeicherte Gateway-Ergebnis abgefragt (13 Versuche mit 10 Sekunden Pause;
+jeder HTTP-Aufruf hat zusätzlich sein eigenes Timeout). Eine möglicherweise
+noch laufende Kodierung wird dabei nicht erneut gestartet. Ist kein gültiges
+Ergebnis abrufbar, stoppt der Lauf. Gateway und LM Studio prüfen und nach
+Abschluss laufender Anfragen `Start-Gesamtlauf.cmd` erneut starten.
+Die Laufdatenbank `Runs/CSS-20261201/css.sqlite3` und den Laufordner behalten:
+Bereits gespeicherte Ergebnisse werden beim Wiederanlauf übersprungen.
+
 ## Freigegebener Gesamtlauf ab 1. Dezember 2026
 
 Auf dem KI-PC die Original-SAVs unter `D:/AI/Data/CSS/Inbox` oder

@@ -3,12 +3,14 @@ import argparse
 from contextlib import closing, contextmanager
 from getpass import getpass
 import hashlib
+from http.client import HTTPException
 import json
 import os
 from pathlib import Path
 import sqlite3
+import time
 import unicodedata
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.request import ProxyHandler, Request, build_opener
 import uuid
 
@@ -202,6 +204,32 @@ class UnusableGatewayResult(ValueError):
     """The gateway replied, but the individual answer has no usable coding."""
 
 
+TRANSPORT_ERRORS = (OSError, URLError, HTTPException)
+
+
+def recover_saved_result(read_saved, label):
+    """Only read after a lost response: the original POST may still be running."""
+    print(f"{label}: Verbindung unterbrochen. Prüfe gespeichertes Gateway-Ergebnis "
+          "mit 13 Leseversuchen und jeweils 10 Sekunden Pause; keine erneute Kodierungsanfrage.", flush=True)
+    for attempt in range(13):
+        if attempt:
+            time.sleep(10)
+        try:
+            saved, _ = read_saved()
+        except HTTPError:
+            raise  # Authentication and server errors need attention, not transport retries.
+        except TRANSPORT_ERRORS:
+            continue
+        if saved is not None:
+            print(f"{label}: Gateway-Ergebnis wiederhergestellt. Lauf wird fortgesetzt.", flush=True)
+            return saved
+    raise ConnectionError(
+        f"{label}: Nach Verbindungsabbruch kein gültiges Gateway-Ergebnis gefunden. "
+        "Bereits gespeicherte Kodierungen bleiben erhalten. Gateway und LM Studio prüfen; "
+        "nach Abschluss laufender Anfragen Start-Gesamtlauf.cmd erneut starten. "
+        "Laufordner und css.sqlite3 nicht löschen.")
+
+
 def gateway_result(call, row, dashboard):
     gateway_id = GATEWAY_ID_BASE + row["id"]
     if gateway_id > 2147483647:
@@ -240,11 +268,21 @@ def gateway_result(call, row, dashboard):
     }
     label = f"Zeile {row['id']} (INTNR {row['intnr']}, Monat {row['month']}, Gateway-ID {gateway_id})"
     for attempt in (1, 2):
-        response = call("/analysis/analyze", request)
+        try:
+            response = call("/analysis/analyze", request)
+        except HTTPError:
+            raise
+        except TRANSPORT_ERRORS:
+            return recover_saved_result(read_saved, label)
         if response.get("status") != "completed" or response.get("cached") is not False:
             reason = "Gateway meldet keine neue abgeschlossene Kodierung"
         else:
-            saved, reason = read_saved()
+            try:
+                saved, reason = read_saved()
+            except HTTPError:
+                raise
+            except TRANSPORT_ERRORS:
+                return recover_saved_result(read_saved, label)
             if saved is not None:
                 return saved
         if attempt == 1:
