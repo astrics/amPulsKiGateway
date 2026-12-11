@@ -158,6 +158,9 @@ foreach (var text in new[] { "Es ist preiswert.", "Wird immer teurer", "gute Kom
     Check(prompt == stablePrompt, "December system prompt depends on statement ranking.");
 }
 Check(decemberConfig["Gateway:ResponseTokenLimits:candidate_rerank"] == "4096", "December output budget wrong.");
+Check(stablePrompt!.Contains("'Rien à déclarer' => NUR 34/Neutral")
+    && stablePrompt.Contains("'Pour l’instant rien à redire' => NUR 35/Neutral"), "Exact customer wording contrast is missing.");
+Check(stablePrompt.Contains("'Rien à déclarer' ist KEIN Code 35"), "Code 35 lacks its explicit exclusion for the confirmed code 34 example.");
 Console.WriteLine($"December profile: 38 codes; system prompt {stablePrompt!.Length} characters. Not a tokenizer measurement.");
 Console.WriteLine($"PASS: {checks} checks; baseline isolation, sync routing, code sentiments and compatibility aggregation. No real model called.");
 
