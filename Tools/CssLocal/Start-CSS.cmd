@@ -26,6 +26,11 @@ if /i "%~1"=="--check" (
     echo Python und CSS-Pakete sind einsatzbereit.
     exit /b 0
 )
+if /i "%~1"=="--coding-input" goto coding_input
+if /i "%~1"=="--coding-prepare" (
+    set "CSS_DELIVERY_MODE=--prepare-only"
+    goto coding_input
+)
 if /i "%~1"=="--october-test" goto october_test
 if /i "%~1"=="--full-run" goto full_run
 if /i "%~1"=="--complete-last-case" goto complete_last_case
@@ -76,6 +81,13 @@ exit /b 1
 "%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0run_december.py" --data "%CSS_ROOT%" %CSS_DECEMBER_MODE%
 set "CSS_EXIT=%ERRORLEVEL%"
 if not "%CSS_EXIT%"=="0" echo Dezember-Lauf unterbrochen. Exitcode: %CSS_EXIT%
+pause
+exit /b %CSS_EXIT%
+
+:coding_input
+"%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0process_deliveries.py" --data "%CSS_ROOT%" %CSS_DELIVERY_MODE%
+set "CSS_EXIT=%ERRORLEVEL%"
+if not "%CSS_EXIT%"=="0" echo Lieferung unterbrochen. Exitcode: %CSS_EXIT%
 pause
 exit /b %CSS_EXIT%
 

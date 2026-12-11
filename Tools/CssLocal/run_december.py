@@ -54,17 +54,20 @@ def acceptance(root, endpoint, force=False):
     return preview, call
 
 
-def prepare(db, data, root):
+def prepare(db, data, root, sources=None):
     delivery = data / "Deliveries" / RUN_NAME / "Inbox"
-    delivery.mkdir(parents=True, exist_ok=True)
-    sources = sorted(delivery.glob("*.sav"))
+    if sources is None:
+        delivery.mkdir(parents=True, exist_ok=True)
+        sources = sorted(delivery.glob("*.sav"))
+    else:
+        sources = list(sources)
     if not sources:
         raise ValueError(f"Neue vollständige Original-SAV-Datei hier ablegen: {delivery}")
     rules = data / "manual-rules-20261211.json"
     if not rules.is_file():
         raise ValueError(f"Freigegebene Regeldatei fehlt: {rules}")
     codebook = Path(css.__file__).resolve().parents[2] / "AIGateway.CSS/Codebooks/css-codes.imported.json"
-    manifest = dict(run=RUN_NAME, revision=REVISION, profile=PROFILE, rulesSha256=css.file_sha256(rules),
+    manifest = dict(run=root.name, revision=REVISION, profile=PROFILE, rulesSha256=css.file_sha256(rules),
                     codebookSha256=css.file_sha256(codebook),
                     sources=[dict(name=source.name, sha256=css.file_sha256(source)) for source in sources])
     # Pin before changing snapshots or importing. Resuming must use exactly the same delivery.

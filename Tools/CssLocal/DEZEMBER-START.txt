@@ -1,113 +1,136 @@
-CSS-Gesamtlauf mit Kundenfreigabe vom 11.12.2026
-================================================
+CSS-Dateiverarbeitung: Input / Output und Quartalslieferungen
+============================================================
+Regelstand: Kundenfreigabe 11.12.2026. Keine echte Kundendatei wurde hier gestartet.
 
-Vorbereitet, noch kein echter Dezember-Datensatz verarbeitet.
-Der bisherige Lauf CSS-20261201 bleibt vollständig erhalten.
+1. Einmalig auf dem KI-PC aktualisieren
+--------------------------------------
+Stash als Sicherung behalten. Gateway und Kodier-Batch beenden.
+Paket entpacken und Installieren-Dezember.cmd starten. Standardrepository:
+D:\GitHub\amPulsKiGateway. Bei abweichendem Repositorypfad das Installations-
+skript mit diesem Pfad als Argument aufrufen.
 
-1. Installation auf dem KI-PC
-----------------------------
-Gateway/Kodierskripte beenden. Im Übergabepaket Quellstand über die vorhandenen
-Dateien im Gateway-Repository kopieren (bisher D:\GitHub\amPulsKiGateway).
-Das Paket enthält keine appsettings.json und keine API-Schlüssel.
-Alternativ Installieren-Dezember.cmd im entpackten Paket starten.
+Das Paket kopiert die vorbereiteten Sourcen und die Regeldatei; Codeänderungen
+von Hand sind nicht erforderlich. Die bestehende appsettings.json und ihre
+API-Schlüssel werden nicht überschrieben.
 
-Daten\manual-rules-20261211.json nach D:\AI\Data\CSS kopieren.
-Gateway-API-Schlüssel aus der vorhandenen Basiskonfiguration weiterverwenden.
-Falls der Schlüssel bisher ausschließlich in appsettings.Gemma4_20Pilot.json
-stand, im neuen Profil unter Gateway:ApiKeys übernehmen oder über
-Gateway__ApiKeys__0 konfigurieren. Keine Schlüssel an uns senden.
+Falls das Dezember-Gateway noch nicht installiert ist: In Visual Studio das
+Profil Gemma4_December2026 auswählen, neu bauen und starten. Alternativ
+Tools\CssLocal\Start-Gateway-Dezember.cmd verwenden. Nur eine Instanz auf
+Port 5000. Ist dieses Profil bereits auf dem letzten Paketstand aktiv, ist
+für die neue Input-/Output-Verarbeitung kein weiterer Gateway-Codewechsel nötig.
 
-2. Gateway neu starten (erforderlich)
-------------------------------------
-In Visual Studio das neue Startprofil Gemma4_December2026 auswählen und das
-Gateway neu bauen/starten. VS selbst muss nicht geschlossen werden.
-Alternativ Tools\CssLocal\Start-Gateway-Dezember.cmd starten (.NET-9-SDK nötig).
-Nur eine Gateway-Instanz auf Port 5000 starten.
-Das neue Profil lauscht lokal auf 127.0.0.1:5000, passend zum lokalen Lauf.
+Wichtig: Ein API-Key, der nur im alten appsettings.Gemma4_20Pilot.json steht,
+muss ins neue Profil Gateway:ApiKeys oder die Basiskonfiguration übernommen
+werden. Das Paket enthält keine eigenen Schlüssel.
 
-LM Studio: API-Identifier gemma-4-12b-it-qat; Kontext 16384, Parallelität 1,
-Thinking AUS im Template (enable_thinking = false). Bisherige GPU-/Batch-
-Einstellungen beibehalten. Das Gateway setzt das Antwortlimit auf 4096.
-Die Eingabe umfasst jetzt alle 38 Codes; Laufzeit pro Aussage kann steigen.
+LM Studio: gemma-4-12b-it-qat, Kontext 16384, Parallelität 1, Thinking AUS
+(enable_thinking = false). Bisherige GPU-/Batch-Einstellungen beibehalten.
+Das Gateway verwendet alle 38 Codes und 4096 Antworttokens.
 
-3. Abnahme vor dem Gesamtlauf
-----------------------------
-Tools\CssLocal\Pruefen-Gateway-Dezember.cmd starten. Das geht bereits, bevor
-die neue Kundendatei vorliegt. Es prüft das Profil, die LM-Studio-Einstellungen
-und zehn Beispiele mit echten Modellanfragen, OHNE lokale Textregeln.
-Alle Beispiele müssen die erwarteten Codes ohne Review-/Parserwarnung liefern.
-Bei einer Abweichung wird der Gesamtlauf nicht freigegeben. Bericht:
-D:\AI\Data\CSS\Runs\CSS-20261211\gateway-acceptance.json
+2. Feste Kundenordner und Batch
+------------------------------
+Neue Original-SAV-Dateien hier ablegen bzw. vorhandene Lieferung liegen lassen:
+C:\Coding\CSS\Input\
 
-Die technischen Offline-Prüfungen im Quellstand ersetzen diese Abnahme nicht.
+Danach per Doppelklick starten:
+C:\Coding\CSS\Start-Verarbeitung.cmd
 
-4. Neue Originaldatei ablegen
------------------------------
-Vollständigen neuen Kundendatensatz einschließlich Dezember hier ablegen:
-D:\AI\Data\CSS\Deliveries\CSS-20261211\Inbox\
+Fertige geprüfte SAV-Ausgaben erscheinen hier:
+C:\Coding\CSS\Output\
 
-Nur die neue Lieferung verwenden, keine bisherigen Ergebnis-SAV-Dateien.
-Benötigt werden INTNR, Monat (YYYYMM), F05_2025 (Zufriedenheit 1-10) und
-F06_2025 (Aussage). Weitere Variablen bleiben erhalten. Falls der Kunde diese
-vier Variablennamen geändert hat, vor dem Lauf die Zuordnung anpassen lassen.
-Keine Monatsbeschränkung: Oktober, November, Dezember und frühere Monate
-werden gemäß dem tatsächlichen Inhalt verarbeitet. CSS-20261211 bezeichnet
-die Regelversion und ist kein Datenfilter.
+Der Batch im Coding-Ordner wird bei der Installation als Verweis auf den
+Starter im Repository erstellt. Dieser heißt Tools\CssLocal\Start-Verarbeitung.cmd.
+Auch Start-Gesamtlauf-Dezember.cmd führt jetzt diese Input-/Output-Verarbeitung
+aus. Keine manuelle Übertragung nach D:\AI\Data\CSS\Deliveries erforderlich.
 
-5. Start und Wiederanlauf
-------------------------
-Tools\CssLocal\Start-Gesamtlauf-Dezember.cmd starten.
-Optional zuerst Start-Gesamtlauf-Dezember.cmd --prepare-only für eine reine
-Importprüfung ohne Gateway-Aufrufe oder SAV-Ausgabe.
+Optionale reine Importprüfung ohne Modell oder Ausgabe:
+Start-Verarbeitung.cmd --prepare-only
 
-Eine frische Laufdatenbank wird verwendet. Bisherige Modell-Ergebnisse und
-Oktober-Seeds werden NICHT übernommen: Sie enthielten bekannte Lücken.
-Die 498 bisherigen/bestätigten exakten Textregeln werden weiterhin angewendet.
-Die nicht freigegebenen 503 Review-Vorschläge wurden NICHT pauschal übernommen.
+Vorab-Prüfung des Gateways auch ohne Kundendatei:
+Tools\CssLocal\Pruefen-Gateway-Dezember.cmd
 
-Duplikate: Schlüssel INTNR + Monat + Quellvariable; identische Antworten werden
-nur einmal kodiert. Wiederholte Zeilen in Originaldateien bleiben beim Export
-erhalten und erhalten dasselbe Ergebnis. Gleicher Schlüssel mit anderem Text
-oder anderer Zufriedenheit stoppt den Import mit vollständigem Rollback.
+Ein bestandener Abnahmetest für denselben Prompt wird wiederverwendet; die
+LM-Studio-Vorprüfung wird bei neuen Kodierarbeiten erneut ausgeführt.
+Der Abnahmetest verwendet zehn echte Modellanfragen ohne lokale Textregeln.
+Bei Abweichungen beginnt keine Massenkodierung.
 
-Nach Unterbrechung denselben Starter erneut ausführen. Gelieferte Dateien,
-Regeldatei und Laufdatenbank nicht löschen/ändern. Eingabe-Prüfsummen und
-Promptversion sind fixiert. Eine veränderte Lieferung ist ein neuer Lauf und
-darf nicht still in den begonnenen Lauf gemischt werden.
+3. Welche Dateien werden verarbeitet?
+-------------------------------------
+Alle direkt im Input liegenden *.sav-Dateien, keine Unterordner.
+Jede Datei wird über SHA-256 und die lokale Verarbeitungsversion registriert.
+Identischer Inhalt und gleiche Version werden nicht erneut verarbeitet, auch
+bei anderem Dateinamen. Geänderter Inhalt oder geänderte Verarbeitungsversion
+werden als eigener Lauf behandelt. Alte Ergebnisse werden nicht überschrieben.
 
-6. Ausgaben und Kontrolle
--------------------------
-Ergebnisse:
-D:\AI\Data\CSS\Runs\CSS-20261211\Outbox\
+Die Version umfasst Regeldatei, Codebuch, Python-Verarbeitung und relevante
+Gateway-Sourcen/Konfiguration. Regeln oder Sourcen nicht während eines Laufs
+ändern. Gateway muss aus dem installierten Quellstand gestartet sein.
 
-Archivierte Arbeitskopien der Originale:
-D:\AI\Data\CSS\Runs\CSS-20261211\_done\
+Der aktuelle Gesamtbestand wird erstmals mit den neuen Regeln frisch kodiert.
+Bisherige Laufdatenbanken und Oktober-Modell-Seeds werden nicht eingelesen.
+Die 498 exakten Textregeln bleiben aktiv. Nicht freigegebene Vorschläge aus
+der 503-Fälle-Prüfliste wurden nicht pauschal übernommen.
 
-Die tatsächlich gelieferten Originale im Deliveries-Ordner bleiben unverändert.
-Laufdatenbank: ...\Runs\CSS-20261211\css.sqlite3
-Laufprotokolle: ...\Runs\CSS-20261211\Logs\
-Eingabe-Prüfsummen: ...\Runs\CSS-20261211\manifest.json
-Qualitätsübersicht: ...\Runs\CSS-20261211\quality-report.json
+4. Quartalslieferungen ab 2027
+------------------------------
+Derselbe Batch ist für spätere Lieferungen verwendbar; kein Terminplan und
+kein Hintergrund-Ordnerwächter werden eingerichtet.
+Bei kumulierten Lieferungen werden bereits fertig verarbeitete Aussagen aus
+diesem neuen Lieferungsregister wiederverwendet, wenn INTNR, Monat,
+Quellvariable, Text, Zufriedenheit, Verarbeitungsversion und der tatsächlich
+geprüfte Gateway-Prompt übereinstimmen. Review-/leere Ergebnisse werden nicht
+übernommen. Neue oder geänderte Aussagen werden neu kodiert.
 
-Die SAV-Dateien enthalten 77 CSS-Zusatzvariablen. Zeilen, Originalwerte und
-Variablenattribute werden nach dem Schreiben vollständig zurückgeprüft.
-CSS_STATUS=2 kennzeichnet fachlich zu prüfende Fälle. Leere Codeergebnisse
-werden immer als Review markiert, auch wenn das Modell needsReview=false setzt.
-Die Übersicht enthält Review-Fälle, Codeanzahl und gemessene Durchschnittszeit.
-Technischer Abschluss ist keine automatische fachliche Kundenfreigabe.
+Bei neuen Regeln/Verarbeitung entsteht eine neue Version; Ergebnisse der alten
+Version werden weder übersprungen noch wiederverwendet. Modellgewichte unter
+demselben API-Identifier werden nicht binär verglichen. Modellwechsel deshalb
+immer als neue Konfiguration/Verarbeitungsversion behandeln.
 
-7. Bestätigte Regeln vom 11.12.2026
-----------------------------------
-- Allgemeine Kommunikation ohne spezifischeres Thema: 38, Sentiment laut Text.
-- Bloße Auszahlungen/Rückzahlungen ohne Beschreibung: 37 neutral; mit App:
-  zusätzlich 24 neutral. Keine automatische Ableitung von 18, 19 oder 36.
-- on peut toujours faire mieux....: 35 neutral.
-- Pour l'instant rien à redire: 35 neutral.
-- Keine negativen Erfahrungen gemacht: 32 positiv.
-- Frühere Freigabe Rien à déclarer / Nix spezielles: weiterhin 34 neutral.
-- Reine Preisnennung weiterhin mit KUZU-Sentiment, explizite Preiswertung hat
-  Vorrang. KUZU wird nicht pauschal auf andere Themen übertragen.
+Monat muss YYYYMM sein, z. B. 202612 oder 202701. Es gibt keinen Monatsfilter.
+Benötigte Quellvariablen: INTNR, Monat, F05_2025 (1-10), F06_2025 (Aussage).
+Weitere Variablen werden erhalten. Ergebnis-SAV mit CSS_-Spalten gehören nicht
+in Input. Bei geänderten Quellvariablennamen muss die Zuordnung angepasst werden.
+Innerhalb einer Lieferung werden identische Schlüssel INTNR/Monat/Quellvariable
+zusammengeführt. Unterschiedlicher Text/Score unter gleichem Schlüssel stoppt
+den Import mit Rollback. Originalzeilen bleiben beim Export erhalten.
 
-Diese Freigabe wurde in Gateway-Anweisungen und lokalem Regel-Snapshot
-eingearbeitet. Eine automatische Synchronisierung mit Hostpoint/MariaDB oder
-ein Dashboard-Import ist nicht Bestandteil dieses lokalen Laufs.
+5. Arbeitskopien, Unterbrechungen und Nachvollziehbarkeit
+-------------------------------------------------------
+Zentrale Registrierung und Wiederverwendung:
+D:\AI\Data\CSS\delivery-register.sqlite3
+
+Pro Inhalt und Version ein eigener Ordner:
+D:\AI\Data\CSS\Runs\CSS-20261211-<Dateihash>-<Versionshash>\
+
+Delivery: unveränderte, per Prüfsumme gesicherte gelieferte Datei.
+Inbox: Arbeitskopie vor Verarbeitung; _done: archivierte Arbeitskopie.
+Inputs: Regelsnapshot; manifest.json/processing-version.json: Eingaben und Version.
+css.sqlite3: gespeicherte Kodierungen; Logs: Laufprotokolle.
+Outbox: intern vollständig zurückgeprüfte SAV-Datei.
+quality-report.json: Review-Fälle, Codeanzahl, Durchschnittszeit.
+
+Nach Unterbrechung denselben Batch erneut starten. Datenbanken, Arbeitskopien
+und Register behalten. Er übernimmt die im begonnenen Lauf gespeicherten
+Ergebnisse; noch offene Aussagen werden weiterverarbeitet. Inputdateien werden
+nicht verschoben oder verändert.
+
+6. Bereitstellung im Output
+--------------------------
+Jede Ausgabe erhält Dateinamen plus Laufkennung. Vorhandene abweichende Dateien
+werden niemals überschrieben. Erst wird in eine temporäre Datei kopiert, danach
+per SHA-256 geprüft und abschließend als *.sav sichtbar gemacht.
+Eine gelöschte Output-Datei wird beim nächsten Batch aus der geprüften internen
+Ausgabe wiederhergestellt, ohne neu zu kodieren. Eine manuell veränderte
+Output-Datei führt zu einer Meldung und wird nicht überschrieben.
+
+Die SAV enthält 77 CSS-Zusatzvariablen. Originalwerte, Zeilen und unterstützte
+SPSS-Variablenattribute werden nach dem Export vollständig zurückgeprüft.
+CSS_STATUS=2 bedeutet fachlicher Prüfbedarf; leere Codes werden immer markiert.
+Technischer Abschluss und Bereitstellung im Output sind keine automatische
+fachliche Kundenfreigabe. Qualitätsbericht vor Weitergabe prüfen.
+
+Bestätigte Regeln: Kommunikation 38; bloße Auszahlungen 37 neutral; die beiden
+bestätigten unbestimmten Beispiele 35 neutral; keine negativen Erfahrungen
+32 positiv. Rien à déclarer / Nix spezielles bleiben 34 neutral. KUZU weiterhin
+nur für reine Preisnennung; explizite Preiswertung hat Vorrang.
+Hostpoint-/MariaDB-Synchronisierung ist nicht Bestandteil dieses lokalen Batchs.
