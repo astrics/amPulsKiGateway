@@ -140,6 +140,25 @@ using var allBody = JsonDocument.Parse(handler.LastBody!);
 Check(allBody.RootElement.GetProperty("max_tokens").GetInt32() == 4096 && allBody.RootElement.GetProperty("temperature").GetDouble() == 0, "All-code request lost its generation settings.");
 var fullPrompt = allPrompts.BuildCandidateRerankSystemPrompt(allRetriever.Retrieve(sample, 14), 14);
 Console.WriteLine($"Project 14: 38 codes; system prompt {fullPrompt.Length} characters. This is not a tokenizer measurement.");
+var decemberConfig = new ConfigurationBuilder().AddJsonFile(Path.Combine(root, "AIGateway.CSS/appsettings.json"))
+    .AddJsonFile(Path.Combine(root, "AIGateway.CSS/appsettings.Gemma4_December2026.json")).Build();
+var decemberPrompts = new CssCodebookPromptService(decemberConfig, NullLogger<CssCodebookPromptService>.Instance);
+var decemberRetriever = new CssCodeCandidateRetriever(decemberPrompts, decemberConfig, NullLogger<CssCodeCandidateRetriever>.Instance);
+Check(decemberPrompts.CustomerFeedbackRevision(13) == "2026-12-11", "December revision not exposed.");
+Check(gemma20Prompts.CustomerFeedbackRevision(13) == "2026-11-24", "Old profile revision changed.");
+Check(decemberPrompts.CustomerFeedbackRevision(12) is null, "December rules leaked to project 12.");
+string? stablePrompt = null;
+foreach (var text in new[] { "Es ist preiswert.", "Wird immer teurer", "gute Kommunikation", "App und Auszahlungen", "on peut toujours faire mieux....", "Pour l’instant rien à redire", "Keine negativen Erfahrungen gemacht" })
+{
+    var all = decemberRetriever.Retrieve(text, 13);
+    Check(all.Select(c => c.Id).SequenceEqual(Enumerable.Range(1, 38)), "December candidate pool must contain all 38 in stable order.");
+    var prompt = decemberPrompts.BuildCandidateRerankSystemPrompt(all, 13);
+    Check(prompt.Contains("Kundenfreigabe 2026-12-11") && prompt.Contains("37/Neutral") && prompt.Contains("35/Neutral"), "December instructions missing.");
+    stablePrompt ??= prompt;
+    Check(prompt == stablePrompt, "December system prompt depends on statement ranking.");
+}
+Check(decemberConfig["Gateway:ResponseTokenLimits:candidate_rerank"] == "4096", "December output budget wrong.");
+Console.WriteLine($"December profile: 38 codes; system prompt {stablePrompt!.Length} characters. Not a tokenizer measurement.");
 Console.WriteLine($"PASS: {checks} checks; baseline isolation, sync routing, code sentiments and compatibility aggregation. No real model called.");
 
 sealed class FixtureHandler : HttpMessageHandler

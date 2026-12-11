@@ -29,6 +29,15 @@ if /i "%~1"=="--check" (
 if /i "%~1"=="--october-test" goto october_test
 if /i "%~1"=="--full-run" goto full_run
 if /i "%~1"=="--complete-last-case" goto complete_last_case
+if /i "%~1"=="--december" goto december_run
+if /i "%~1"=="--december-prepare" (
+    set "CSS_DECEMBER_MODE=--prepare-only"
+    goto december_run
+)
+if /i "%~1"=="--december-check" (
+    set "CSS_DECEMBER_MODE=--check-gateway"
+    goto december_run
+)
 set "CSS_RULES=%CSS_ROOT%\manual-rules.json"
 if not exist "%CSS_RULES%" set "CSS_RULES=%CSS_ROOT%\manual-rules-20261106.json"
 "%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0css_local.py" --root "%CSS_ROOT%" process-inbox --seed "%CSS_ROOT%\october-results.json" --rules "%CSS_RULES%" --prompt-key
@@ -62,6 +71,13 @@ exit /b %CSS_EXIT%
 echo Python 3.12 wurde nicht gefunden. Installiere Python 3.12 oder setze CSS_PYTHON auf den Pfad zu python.exe.
 pause
 exit /b 1
+
+:december_run
+"%CSS_PYTHON%" %PY_ARGS% -u -X utf8 "%~dp0run_december.py" --data "%CSS_ROOT%" %CSS_DECEMBER_MODE%
+set "CSS_EXIT=%ERRORLEVEL%"
+if not "%CSS_EXIT%"=="0" echo Dezember-Lauf unterbrochen. Exitcode: %CSS_EXIT%
+pause
+exit /b %CSS_EXIT%
 
 :missing_packages
 echo Fuer diese Python-Installation fehlen pandas oder pyreadstat.

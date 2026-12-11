@@ -1,0 +1,65 @@
+{
+  "revision": "2026-12-11",
+  "approvedExamples": [
+    {
+      "intnr": 925010709,
+      "month": 202501,
+      "text": "gute Kommunikation",
+      "codes": {
+        "38": "Positiv"
+      }
+    },
+    {
+      "intnr": 926020620,
+      "month": 202602,
+      "text": "kommunikation könnte besser sein",
+      "codes": {
+        "38": "Negativ"
+      }
+    },
+    {
+      "intnr": 926060384,
+      "month": 202606,
+      "text": "App und Auszahlungen",
+      "codes": {
+        "24": "Neutral",
+        "37": "Neutral"
+      }
+    },
+    {
+      "intnr": 926070244,
+      "month": 202607,
+      "text": "Abwicklung, Auszahlung",
+      "codes": {
+        "37": "Neutral"
+      }
+    },
+    {
+      "intnr": 925010190,
+      "month": 202501,
+      "text": "on peut toujours faire mieux....",
+      "codes": {
+        "35": "Neutral"
+      }
+    },
+    {
+      "intnr": 925080040,
+      "month": 202508,
+      "text": "Pour l’instant rien à redire",
+      "codes": {
+        "35": "Neutral"
+      }
+    },
+    {
+      "intnr": 925050503,
+      "month": 202505,
+      "text": "Keine negativen Erfahrungen gemacht",
+      "codes": {
+        "32": "Positiv"
+      }
+    }
+  ],
+  "baseRules": 491,
+  "activeRules": 498,
+  "note": "Nur bestätigte Kundenregeln. Die Entwurfsliste mit 503 Fällen wurde nicht automatisch übernommen."
+}

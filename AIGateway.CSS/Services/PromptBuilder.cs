@@ -25,6 +25,7 @@ public sealed class CssCodebookPromptService
     private readonly string _candidateSurveyContext;
     private readonly HashSet<int> _customerRulesProjects;
     private readonly HashSet<int> _customerFeedbackProjects;
+    private readonly HashSet<int> _customerFeedbackDecemberProjects;
     private readonly string _promptVariant;
     private readonly int _maxCodeGroupsPerStatement;
     private readonly int _maxCodingRuleLength;
@@ -54,6 +55,7 @@ public sealed class CssCodebookPromptService
             .GetChildren().Select(entry => int.TryParse(entry.Value, out var id) ? id : 0)
             .Where(id => id > 0).ToHashSet();
         _customerFeedbackProjects = config.GetSection("CssCodebook:CustomerFeedbackProjects").Get<int[]>()?.ToHashSet() ?? [];
+        _customerFeedbackDecemberProjects = config.GetSection("CssCodebook:CustomerFeedback20261211Projects").Get<int[]>()?.ToHashSet() ?? [];
         _promptVariant = NormalizePromptVariant(config["CssCodebook:PromptVariant"]);
         _maxCodeGroupsPerStatement = Math.Max(1, config.GetValue<int?>("CssCodebook:MaxCodeGroupsPerStatement") ?? 3);
         _maxCodingRuleLength = Math.Max(80, config.GetValue<int?>("CssCodebook:MaxCodingRuleLength") ?? GetDefaultCodingRuleLength(_promptVariant));
@@ -266,10 +268,17 @@ public sealed class CssCodebookPromptService
     public bool UsesCustomerFeedback(int? projectId) => projectId is int id
         && _customerRulesProjects.Contains(id) && _customerFeedbackProjects.Contains(id);
 
+    public bool UsesDecemberFeedback(int? projectId) => UsesCustomerFeedback(projectId)
+        && projectId is int id && _customerFeedbackDecemberProjects.Contains(id);
+
+    public string? CustomerFeedbackRevision(int? projectId) => UsesDecemberFeedback(projectId)
+        ? CssCustomerRules20261211.Revision : UsesCustomerFeedback(projectId) ? "2026-11-24" : null;
+
     public string BuildCandidateRerankSystemPrompt(IReadOnlyList<CssCodeCandidate> candidates, int? projectId = null)
     {
         var customerRules = projectId.HasValue && _customerRulesProjects.Contains(projectId.Value);
         var customerFeedback = UsesCustomerFeedback(projectId);
+        var decemberFeedback = UsesDecemberFeedback(projectId);
         var builder = new StringBuilder();
         builder.AppendLine("Du klassifizierst genau eine offene Kundenaussage einer Krankenversicherung.");
         builder.AppendLine("Pruefe jeden bereitgestellten CSS-Codekandidaten unabhaengig mit match=true oder match=false.");
@@ -287,6 +296,7 @@ public sealed class CssCodebookPromptService
         builder.AppendLine();
         if (customerRules) CssCustomerRules20261030.AppendInstructions(builder);
         if (customerFeedback) CssCustomerRules20261030.AppendFollowUpInstructions(builder);
+        if (decemberFeedback) CssCustomerRules20261211.AppendInstructions(builder);
         builder.AppendLine("Ausgabe ausschliesslich als JSON in dieser Form:");
         builder.AppendLine("{");
         builder.AppendLine("  \"decisions\": [");
@@ -304,6 +314,7 @@ public sealed class CssCodebookPromptService
             builder.AppendLine($"Codegruppe: {candidate.CodeGroup}");
             var codingRule = customerRules ? CssCustomerRules20261030.CodingRule(candidate.Id) ?? candidate.CodingRule : candidate.CodingRule;
             if (customerFeedback) codingRule = CssCustomerRules20261030.FollowUpRule(candidate.Id) ?? codingRule;
+            if (decemberFeedback) codingRule = CssCustomerRules20261211.Rule(candidate.Id) ?? codingRule;
             if (!string.IsNullOrWhiteSpace(codingRule))
             {
                 builder.AppendLine($"Waehlen bei: {NormalizeWhitespace(codingRule)}");
@@ -313,6 +324,7 @@ public sealed class CssCodebookPromptService
                 ? CssCustomerRules20261030.Boundary(candidate.Id) ?? CssCandidateKnowledgeBase.GetBoundaryHint(candidate.Id)
                 : CssCandidateKnowledgeBase.GetBoundaryHint(candidate.Id);
             if (customerFeedback) boundaryHint = CssCustomerRules20261030.FollowUpBoundary(candidate.Id) ?? boundaryHint;
+            if (decemberFeedback) boundaryHint = CssCustomerRules20261211.Boundary(candidate.Id) ?? boundaryHint;
             if (!string.IsNullOrWhiteSpace(boundaryHint))
             {
                 builder.AppendLine($"Nicht waehlen bei / Abgrenzung: {boundaryHint}");

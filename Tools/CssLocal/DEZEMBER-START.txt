@@ -1,0 +1,113 @@
+CSS-Gesamtlauf mit Kundenfreigabe vom 11.12.2026
+================================================
+
+Vorbereitet, noch kein echter Dezember-Datensatz verarbeitet.
+Der bisherige Lauf CSS-20261201 bleibt vollständig erhalten.
+
+1. Installation auf dem KI-PC
+----------------------------
+Gateway/Kodierskripte beenden. Im Übergabepaket Quellstand über die vorhandenen
+Dateien im Gateway-Repository kopieren (bisher D:\GitHub\amPulsKiGateway).
+Das Paket enthält keine appsettings.json und keine API-Schlüssel.
+Alternativ Installieren-Dezember.cmd im entpackten Paket starten.
+
+Daten\manual-rules-20261211.json nach D:\AI\Data\CSS kopieren.
+Gateway-API-Schlüssel aus der vorhandenen Basiskonfiguration weiterverwenden.
+Falls der Schlüssel bisher ausschließlich in appsettings.Gemma4_20Pilot.json
+stand, im neuen Profil unter Gateway:ApiKeys übernehmen oder über
+Gateway__ApiKeys__0 konfigurieren. Keine Schlüssel an uns senden.
+
+2. Gateway neu starten (erforderlich)
+------------------------------------
+In Visual Studio das neue Startprofil Gemma4_December2026 auswählen und das
+Gateway neu bauen/starten. VS selbst muss nicht geschlossen werden.
+Alternativ Tools\CssLocal\Start-Gateway-Dezember.cmd starten (.NET-9-SDK nötig).
+Nur eine Gateway-Instanz auf Port 5000 starten.
+Das neue Profil lauscht lokal auf 127.0.0.1:5000, passend zum lokalen Lauf.
+
+LM Studio: API-Identifier gemma-4-12b-it-qat; Kontext 16384, Parallelität 1,
+Thinking AUS im Template (enable_thinking = false). Bisherige GPU-/Batch-
+Einstellungen beibehalten. Das Gateway setzt das Antwortlimit auf 4096.
+Die Eingabe umfasst jetzt alle 38 Codes; Laufzeit pro Aussage kann steigen.
+
+3. Abnahme vor dem Gesamtlauf
+----------------------------
+Tools\CssLocal\Pruefen-Gateway-Dezember.cmd starten. Das geht bereits, bevor
+die neue Kundendatei vorliegt. Es prüft das Profil, die LM-Studio-Einstellungen
+und zehn Beispiele mit echten Modellanfragen, OHNE lokale Textregeln.
+Alle Beispiele müssen die erwarteten Codes ohne Review-/Parserwarnung liefern.
+Bei einer Abweichung wird der Gesamtlauf nicht freigegeben. Bericht:
+D:\AI\Data\CSS\Runs\CSS-20261211\gateway-acceptance.json
+
+Die technischen Offline-Prüfungen im Quellstand ersetzen diese Abnahme nicht.
+
+4. Neue Originaldatei ablegen
+-----------------------------
+Vollständigen neuen Kundendatensatz einschließlich Dezember hier ablegen:
+D:\AI\Data\CSS\Deliveries\CSS-20261211\Inbox\
+
+Nur die neue Lieferung verwenden, keine bisherigen Ergebnis-SAV-Dateien.
+Benötigt werden INTNR, Monat (YYYYMM), F05_2025 (Zufriedenheit 1-10) und
+F06_2025 (Aussage). Weitere Variablen bleiben erhalten. Falls der Kunde diese
+vier Variablennamen geändert hat, vor dem Lauf die Zuordnung anpassen lassen.
+Keine Monatsbeschränkung: Oktober, November, Dezember und frühere Monate
+werden gemäß dem tatsächlichen Inhalt verarbeitet. CSS-20261211 bezeichnet
+die Regelversion und ist kein Datenfilter.
+
+5. Start und Wiederanlauf
+------------------------
+Tools\CssLocal\Start-Gesamtlauf-Dezember.cmd starten.
+Optional zuerst Start-Gesamtlauf-Dezember.cmd --prepare-only für eine reine
+Importprüfung ohne Gateway-Aufrufe oder SAV-Ausgabe.
+
+Eine frische Laufdatenbank wird verwendet. Bisherige Modell-Ergebnisse und
+Oktober-Seeds werden NICHT übernommen: Sie enthielten bekannte Lücken.
+Die 498 bisherigen/bestätigten exakten Textregeln werden weiterhin angewendet.
+Die nicht freigegebenen 503 Review-Vorschläge wurden NICHT pauschal übernommen.
+
+Duplikate: Schlüssel INTNR + Monat + Quellvariable; identische Antworten werden
+nur einmal kodiert. Wiederholte Zeilen in Originaldateien bleiben beim Export
+erhalten und erhalten dasselbe Ergebnis. Gleicher Schlüssel mit anderem Text
+oder anderer Zufriedenheit stoppt den Import mit vollständigem Rollback.
+
+Nach Unterbrechung denselben Starter erneut ausführen. Gelieferte Dateien,
+Regeldatei und Laufdatenbank nicht löschen/ändern. Eingabe-Prüfsummen und
+Promptversion sind fixiert. Eine veränderte Lieferung ist ein neuer Lauf und
+darf nicht still in den begonnenen Lauf gemischt werden.
+
+6. Ausgaben und Kontrolle
+-------------------------
+Ergebnisse:
+D:\AI\Data\CSS\Runs\CSS-20261211\Outbox\
+
+Archivierte Arbeitskopien der Originale:
+D:\AI\Data\CSS\Runs\CSS-20261211\_done\
+
+Die tatsächlich gelieferten Originale im Deliveries-Ordner bleiben unverändert.
+Laufdatenbank: ...\Runs\CSS-20261211\css.sqlite3
+Laufprotokolle: ...\Runs\CSS-20261211\Logs\
+Eingabe-Prüfsummen: ...\Runs\CSS-20261211\manifest.json
+Qualitätsübersicht: ...\Runs\CSS-20261211\quality-report.json
+
+Die SAV-Dateien enthalten 77 CSS-Zusatzvariablen. Zeilen, Originalwerte und
+Variablenattribute werden nach dem Schreiben vollständig zurückgeprüft.
+CSS_STATUS=2 kennzeichnet fachlich zu prüfende Fälle. Leere Codeergebnisse
+werden immer als Review markiert, auch wenn das Modell needsReview=false setzt.
+Die Übersicht enthält Review-Fälle, Codeanzahl und gemessene Durchschnittszeit.
+Technischer Abschluss ist keine automatische fachliche Kundenfreigabe.
+
+7. Bestätigte Regeln vom 11.12.2026
+----------------------------------
+- Allgemeine Kommunikation ohne spezifischeres Thema: 38, Sentiment laut Text.
+- Bloße Auszahlungen/Rückzahlungen ohne Beschreibung: 37 neutral; mit App:
+  zusätzlich 24 neutral. Keine automatische Ableitung von 18, 19 oder 36.
+- on peut toujours faire mieux....: 35 neutral.
+- Pour l'instant rien à redire: 35 neutral.
+- Keine negativen Erfahrungen gemacht: 32 positiv.
+- Frühere Freigabe Rien à déclarer / Nix spezielles: weiterhin 34 neutral.
+- Reine Preisnennung weiterhin mit KUZU-Sentiment, explizite Preiswertung hat
+  Vorrang. KUZU wird nicht pauschal auf andere Themen übertragen.
+
+Diese Freigabe wurde in Gateway-Anweisungen und lokalem Regel-Snapshot
+eingearbeitet. Eine automatische Synchronisierung mit Hostpoint/MariaDB oder
+ein Dashboard-Import ist nicht Bestandteil dieses lokalen Laufs.

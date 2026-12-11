@@ -1,0 +1,504 @@
+# Nr|Vorschlag (= unverändert, ? offen; + positiv, - negativ, 0 neutral)|H eindeutig, M intern prüfen, Q fachliche Rückfrage|Begründung
+1|32:0|M|Seit Geburt versichert: Zugehörigkeit ohne Wertung; tatsächliches Alter und Erfahrungsdauer unbekannt.
+2|33:0|M|Gerade erst abgeschlossen; geringe Erfahrung liegt nahe, wird aber nicht ausdrücklich bewertet. Nicht allein aus Wechsel ableiten.
+3|=|M|Bloße Beschreibung als klassische Versicherung passt ohne spezifischeres Merkmal zu Sonstiges; Abgrenzung Produktnennung 9 intern prüfen.
+4|?|Q|Kontakt und Rückerstattung ohne Aussage zur Dauer: 19 nicht belegt. Ist Leistungsübernahme oder Rückforderungsprozess gemeint?
+5|24:+|H|Scanning-Prozess ausdrücklich ausgezeichnet; laut Leitfaden Code 24.
+6|33:0|M|Neu versichert, aber fehlende Erfahrung nicht ausdrücklich genannt. Einzelfallauslegung prüfen.
+7|=|H|Gute Beratung, schnelle Erstattung und hohe Deckung sind getrennt belegt.
+8|35:0|M|Unspezifisches Verbesserungspotenzial ohne konkreten Versicherungsaspekt; Abgrenzung zu allgemeiner Zufriedenheit vereinheitlichen.
+9|31:-|M|Pinailleur bedeutet kleinlich/pedantisch; spricht eher für mangelnde Kulanz als unbrauchbaren Text.
+10|?|Q|Nachlassende Zahlungsmoral ist negativ; bleibt offen, ob verspätete Erstattung (19) oder ausbleibende Übernahme (18) gemeint ist.
+11|9:-|M|Kritik an der Erweiterung des Produktangebots um Mobiliarversicherung; kein Krankenversicherungsleistungsfall.
+12|12:0,24:0,7:0|M|Themennennungen für Modell, App und Bezahlung; Art der Bezahlung bzw. Hilfe bleibt unspezifisch.
+13|35:0|M|Allgemeines Verbesserungspotenzial ohne benannten Bereich; einheitliche Auffangregel erforderlich.
+14|15:+,19:+,2:+|M|Schnelle Anliegen und Auszahlung getrennt; diskret spricht für vertrauenswürdigen Umgang. Kein eigenständiges allgemeines Service- oder Kompetenzlob.
+15|=|H|Allgemeines Lob der CSS sowie Kritik an Kundenservice und Kompetenz ausdrücklich vorhanden.
+16|6:-|H|Explizite Preissteigerung negativ, unabhängig vom Zufriedenheitswert.
+17|15:+,38:+,6:-|H|Schneller guter Service und kritisierter Rabatt gehören zu 15/38/6; Rabatt nicht zusätzlich Zahlungsprozess.
+18|1:+|M|Unterstützung durch Berater spricht für Hilfsbereitschaft; positive Wertung aus Unterstützung, nicht aus KUZU.
+19|18:0|M|Schwangerschaftsleistung ist spezifisches Übernahmethema; kein zusätzliches unspezifisches Leistungsthema 37.
+20|18:+,32:+|M|Erhaltene Zusatzleistungen und fehlende mühsame Erfahrungen; korrekte Abrechnung nicht ausdrücklich behauptet.
+21|=|H|Eigenständiges allgemeines Servicelob und ausdrückliche Schnelligkeit.
+22|38:+|Q|Gute Kommunikation ist klar positiv; soll allgemeine Kommunikation künftig unter Service 38 laufen? Keine automatische Gleichsetzung mit Transparenz 2.
+23|=|H|Guter allgemeiner Service, Schnelligkeit und Freundlichkeit sind belegt.
+24|12:-|M|Delegationsschein und Regelverstoß betreffen alternatives Modell; keine Ablehnung einer Leistung oder Bewertung des Arztes beschrieben.
+25|19:+,24:+|H|Einfache App und schnelle Rechnungs-/Rückerstattungsbearbeitung; kein zusätzlicher allgemeiner Zeitcode 15.
+26|35:0|H|Subjektives Empfinden ohne inhaltliche Bewertung oder konkreten Aspekt.
+27|35:0|M|Unspezifische frühere Komplikationen; kein konkreter Fachcode belegbar.
+28|32:+,6:-|M|Keine Beanstandung der eigenen Kasse, explizite Preisbeschwerde im Kassenvergleich; Zuordnung der allgemeinen Preisbeschwerde zur eigenen Kasse prüfen.
+29|32:+|H|Explizit zufrieden; keine weitere Beanstandung ist kein eigener Zusatzcode.
+30|1:+|Q|Hilft mir viel ist positiv; ist persönliche Unterstützung (1), Leistungsübernahme (18) oder allgemeiner Nutzen (32) gemeint?
+31|33:0|H|Noch nie gebraucht: ausdrücklich fehlende Nutzungserfahrung.
+32|=|H|Service und allgemeine Leistungen werden jeweils ausdrücklich gelobt.
+33|12:-,6:-,38:+|H|Unbezahlbare Prämie, fehlende Modellwechseloption und ausdrücklich guter Service; bisher fehlendes Servicelob ergänzen.
+34|33:0|H|Bisher keinen Kontakt bzw. keine Erfahrung gehabt.
+35|19:+,36:+|M|Einfach und schnell bei der Abrechnung; Dauer ist 19, Einfachheit je nach Prozess 36. Keine Transparenzbehauptung.
+36|=|H|Persönliche und freundliche Beratung explizit; Vertragsanpassung allein liefert keinen zusätzlichen Code.
+37|4:+,6:-,37:+|M|Gute Beratung und Leistungsabwicklung, relativ teuer; eine schnelle Auszahlung wird nicht genannt, daher 19 entfernen.
+38|=|H|Guter allgemeiner, persönlicher und schneller Service als getrennte Aspekte.
+39|15:+,4:+,1:+|M|Schnelle professionelle Hilfe ist belegt; korrekt bezieht sich nicht auf Leistungsabrechnung, daher kein 21.
+40|18:0|M|Ausländische Spitalkosten ohne Wertung; Übernahmethema, keine Erstattungsdauer.
+41|=|H|Schnelle einfache Abwicklung und ausdrücklich gute App.
+42|33:0|M|Erst seit kurzem dabei; geringe Erfahrung plausibel, aber nicht ausdrücklich als Bewertungsgrund beschrieben.
+43|35:0|M|Perfektion/Verbesserungsspielraum ohne konkreten Versicherungsaspekt; Auffangregel vereinheitlichen.
+44|35:0|M|Allgemeines Verbesserungspotenzial ohne thematische Aussage.
+45|38:0,9:0|H|Service und Zusatzversicherung als eigenständige Themen; keine Wertung ergänzen.
+46|32:+,26:-,4:-,3:-|M|Langjährige Zugehörigkeit und aktuelle Zufriedenheit sowie Imagekritik; regionale Kompetenz positiv/negativ gegensätzlich. Ein Sentiment pro Code kann den Gegensatz nicht vollständig abbilden; aktuelle lokale Kritik priorisiert.
+47|38:+,12:-,7:-|Q|Positiver Service, negatives Hausarztmodell; Medikamentenfakturierung kann Zahlungsweg (22) oder Übernahme/Abrechnung betreffen. Prozessreferenz klären.
+48|32:0|H|Über 25 Jahre Zugehörigkeit ohne ausdrückliches Lob.
+49|9:-|Q|Problem mit Zusatzversicherung ohne Details: Produkt, Leistungsablehnung (18) oder Aufnahmebedingungen (11)? Vorläufig nur Produktthema.
+50|34:0|H|Nichts Besonderes zu melden; entspricht bestätigter Keine-Angabe-Regel.
+51|32:-|M|Einige Sorgen als allgemeine Kritik; ein noch ungelöstes konkretes Anliegen ist nicht beschrieben.
+52|34:0|H|Rien de particulier entspricht bestätigtem Nix-spezielles-Prinzip.
+53|38:+,15:+,14:+,2:+|M|Guter Service, schnelle seriöse Bearbeitung und Erreichbarkeit; seriös kann Vertrauenswürdigkeit zusätzlich begründen.
+54|18:-|M|Gewünschte Zahndeckung legt fehlende Kostenübernahme nahe; kein bloßes Informationsdefizit.
+55|1:-|H|Fehlendes Interesse an Kunden ist klare Kritik an Kundenorientierung.
+56|24:0,38:0|Q|Portal und Betreuung sind klare Themen; Rückzahlungen allein entscheiden nicht zwischen 18 und 36. 36 bisher nicht ausreichend belegt.
+57|32:+,38:-,29:-,18:-|M|Allgemeine Zufriedenheit, Kommunikation, Organisation und Leistungsdeckung getrennt; Kommunikationszuordnung zu 38 intern vereinheitlichen.
+58|26:+|M|Verlässlicher Partner bewertet die Krankenversicherung; kein Mitarbeiterbezug für 2 ausdrücklich vorhanden.
+59|35:0|H|Begründet nur die abgegebene Note, ohne fachlichen Inhalt.
+60|14:+,2:+|M|Erreichbarkeit und Ehrlichkeit sind klar; Bezug zur Versicherung oder zu Mitarbeitenden bleibt offen.
+61|34:0|H|Unverständliche Zeichenfolge ohne verwertbaren Inhalt.
+62|27:0|M|Arbeitgeberbeziehung ist verwertbarer sonstiger Grund, keine aus dem Score abzuleitende Zufriedenheit.
+63|19:+,21:+|H|Gute korrekte und schnelle Abrechnung; 15 nicht zusätzlich für denselben Erstattungsvorgang.
+64|=|H|Schnelle zuverlässige Auskunft und kompetentes Personal explizit.
+65|15:-|H|Schwerfälligkeit als langsame Abwicklung analog bestätigter Regel manchmal langatmig.
+66|3:+,4:+,19:+,36:+,10:+|H|Nette kompetente Beratung, schnelle unkomplizierte Auszahlung und Gesundheitskurse: Prävention statt zusätzlicher 18, Rückforderung statt zusätzlicher 5.
+67|=|H|Gute Beratung, Preise und Angebote explizit positiv.
+68|32:+|H|Ausdrücklich fehlende Probleme sind allgemeine positive Erfahrung, kein ungelöstes Anliegen.
+69|6:-|H|Explizite Prämiensteigerung ist negatives Preisthema.
+70|9:0|M|Halbprivate Versicherung als Produktnennung; eigene Zahlungspflicht ohne klaren Zahlungsprozess.
+71|18:0|Q|Bezahlung von Rechnungen: zahlt die Kasse Leistungen (18) oder zahlt der Versicherte Prämien (7)? Kein eindeutig bestätigter Prozess.
+72|9:0|H|Produktangebot ohne positive oder negative Wertung; Score darf nur reine Preisnennung werten.
+73|6:-|M|Unterjährige Tarifänderung ist Preisthema; negative Wertung aus Notsituation nur bedingt eindeutig.
+74|32:0|H|Seit vielen Jahren versichert, keine ausdrücklich positive Wertung.
+75|19:+,18:+|M|Schnelle Rechnungsbearbeitung und Übernahme; Vergleich mit anderen Kassen ist keine zusätzliche allgemeine Landschaftsaussage 30.
+76|35:0|M|Verweist nur auf den Zufriedenheitsgrad ohne positive oder negative Textbewertung; Score nicht übertragen.
+77|32:0|H|Seit Geburt versichert: langjährige Zugehörigkeit.
+78|30:-|H|Ausdrückliche Kritik am Schweizer Gesundheitssystem generell.
+79|32:0|M|Bekanntheit mit Vorbehalt ist keine eindeutig positive Zufriedenheit; neutrale allgemeine Beziehung.
+80|32:0|H|Langjährige Kundin ohne explizite Wertung.
+81|27:0|M|Versicherung der Familie als sonstiger Grund; keine Dauer, Qualität oder Zufriedenheit behauptet.
+82|=|H|Schnelle unkomplizierte Bearbeitung und ausdrücklich teuer.
+83|26:+,6:-,38:+,37:+|M|Aktivität/Fairness der Kasse ist eher Image als Mitarbeiter-Ehrlichkeit; Service, Leistungen und Preis separat explizit bewertet.
+84|18:0|Q|Zusatzleistungsübernahme und Hinterfragen angesprochen; unklar, ob negativ oder bloße Beschreibung.
+85|6:+,15:+|H|Reine Preis-Leistungs-Nennung bei KUZU 10 positiv; Schnelligkeit nach bestätigter Kundenregel positiv.
+86|9:-|M|Zweifel am passenden Familienversicherungspaket betreffen Qualität/Individualität des Angebots.
+87|32:0,6:-|H|Seit Geburt treu ohne explizite Zufriedenheit; steigende Prämien und fehlende Treuerabatte negativ.
+88|9:+,14:-,4:-,16:-|M|Gesamtpaket gemäß Kundenregel 9 positiv; schlechte Erreichbarkeit/Kompetenz, fehlender vertrauter Kontakt; kein ausdrücklich gutes Preisthema.
+89|19:+,21:+|H|Zügige saubere Abrechnung; spezifischer Zeitcode 19 statt zusätzlicher 15.
+90|32:+|M|Grundsätzliche Zufriedenheit und unspezifischer schlechter Fall; kein eindeutig zuordenbarer weiterer Fachaspekt.
+91|27:0|M|Beschäftigung bei CSS ist sonstiger persönlicher Grund, keine bewertete Erfahrung ableiten.
+92|38:+|Q|Gute Kommunikation positiv; einheitliche Zuordnung von allgemeiner Kommunikation zu Service 38 bestätigen.
+93|2:-,38:-|M|Unfaire Bindungsmethoden und negatives Personal/Telefonverhalten; reine Erreichbarkeitsdauer nicht behauptet.
+94|34:0|M|Nichts Außergewöhnliches als Variante von nichts Besonderes; 34 nach bestätigter Regel naheliegend.
+95|33:0|H|Noch nie genutzt: fehlende Erfahrung explizit.
+96|32:+|H|Je suis contente ist ausdrückliche allgemeine Zufriedenheit.
+97|3:-,38:-|H|Früher höflicher guter Service, jetzt ausdrücklich nicht mehr; gegenwärtige negative Bewertung.
+98|=|H|Antwortzeit bloß genannt, daher 15 neutral; keine Wertung aus KUZU.
+99|33:0|M|Abgebrochene Aussage über Nichtnutzung; geringe Erfahrung naheliegend, Textrest unklar.
+100|=|H|Korrekte und schnelle Abrechnung explizit: 21 und 19.
+101|16:0|H|Filiale in der Nähe ist Vor-Ort-Agentur; keine ausdrückliche Wertung.
+102|=|H|Guter schneller Service und negativer Preis jeweils explizit.
+103|15:+,24:0|Q|Schnelligkeit klar positiv; online als Portal plausibel. Zahlungen können Prämienprozess (7) oder Erstattung (18/19) meinen.
+104|15:+,24:0|M|Rasche und digitale Abwicklung ohne Erstattungsbezug; 19 unbelegt. Digitaler Kanal wird nur genannt, nicht ausdrücklich gelobt.
+105|15:+,5:+|H|Schnelle unkomplizierte Anfragenbearbeitung; kein eigenständiges allgemeines Servicelob.
+106|32:+|H|Meistens läuft alles wie erwartet: allgemeine positive Erfahrung.
+107|4:+,3:+|H|Sehr gute nette Beratung; keine persönliche Betreuung oder eigenständiger allgemeiner Service benannt.
+108|10:0|H|Active365-Förderprogramme betreffen Präventionsleistungen, ohne explizite Wertung.
+109|=|H|Freundlichkeit und Kompetenz ausdrücklich genannt.
+110|32:+|H|Keine negativen Erfahrungen ist positive allgemeine Erfahrung, nicht fehlende Erfahrung.
+111|=|H|Einfache Abwicklung sowie schnelle Antwort und Auszahlung als getrennte Aspekte.
+112|15:-|H|Manchmal langsam entspricht bestätigter unspezifischer Zeitregel.
+113|15:+,5:+,31:-|H|Schnelle einfache Abwicklung und ausdrücklich fehlende Großzügigkeit; Preis und allgemeine Zufriedenheit nicht ausdrücklich beschrieben.
+114|27:0|M|Frühere berufliche Beziehung ist sonstiger Grund, keine konkrete Leistungs- oder Servicebewertung.
+115|32:+,6:-|H|Versicherung insgesamt super, Preis ausgenommen; kein Produktangebot 9 benannt.
+116|=|H|Gute schnelle Beratung und gutes Preis-Leistungs-Verhältnis.
+117|=|H|Eigenständiges allgemeines Servicelob und Schnelligkeit.
+118|4:-|Q|Mehr Information gewünscht; Beratungsqualität (4), allgemeine Kommunikation (38) oder schriftliche Information (29)? Kein ungelöstes Anliegen belegt.
+119|35:0|M|Allgemeines Verbesserungspotenzial ohne konkretes Thema; Auffangregel einheitlich festlegen.
+120|35:0|M|Genereller Steigerungsspielraum ohne konkreten Versicherungsbezug.
+121|18:+,15:+,5:+|M|Hohe Zusatzleistungsübernahme und allgemeine schnelle einfache Abwicklung; falls schnell explizit Rückerstattung meint, 19 statt 15 prüfen.
+122|21:+|H|Abrechnungen haben immer gut geklappt: positive Abwicklungsqualität, keine Dauerbehauptung.
+123|21:+,6:+|M|Gute korrekte langjährige Abwicklung, explizit Preis-Leistung okay; keine Schnelligkeit und kein eigenständiges Zufriedenheitslob.
+124|32:+,15:-|H|Allgemein optimal, lange Antworten über App; keine Appfunktion oder technischer Defekt beschrieben.
+125|4:0,37:0|H|Beratung und allgemeine Leistungen bloß genannt; keine konkrete Übernahme für 18.
+126|=|H|After-Sales-Service allgemein ohne Wertung ist 38 neutral.
+127|37:+,4:-,36:-|M|Leistungen okay positiv; mühsame Beratung/Information und Abrechnung. Abrechnungsprozess statt Fehlercode 21; genaue Prozessabgrenzung intern prüfen.
+128|29:-|H|Sehr bürokratisch/prozedural ist negatives Administrationsthema.
+129|32:+|H|Super Versicherung ist klare allgemeine Zufriedenheit.
+130|6:+|H|Preiswert ist ausdrücklich positiv; KUZU 5 darf diese Wertung nicht überschreiben.
+131|35:0|M|Künftiger Wechsel der Tochter ohne konkreten Bewertungsaspekt; keine doppelte Auffangkodierung 27 und 35.
+132|32:+|H|Bereitet keine Sorgen: allgemeine positive Erfahrung.
+133|14:+|M|Gute Kontaktmöglichkeiten sprechen für Erreichbarkeit; keine besondere Hilfsbereitschaft belegt.
+134|6:+|H|Mitarbeiterrabatt ist Preiscode; bloße Nennung bei KUZU 8 nach Kundenregel positiv zu setzen.
+135|19:+,36:+|H|Schnelle problemlose Rückerstattung: spezifischer Prozesscode 36 statt doppeltem 5.
+136|=|H|Allgemein guter Kundendienst und oft freundliche Mitarbeiter ausdrücklich getrennt.
+137|=|H|Rasche Anfragen/Rechnungen und Mitgefühl für Anliegen: drei belegte Aspekte.
+138|=|H|Zusatzleistungen ohne konkrete Übernahme oder Wertung als allgemeine Leistungen neutral.
+139|27:0|M|Arbeitgeberbeziehung ist sonstiger Grund; keine Qualitätswertung aus KUZU ableiten.
+140|32:-|M|Angekündigte Kündigung wegen nicht genannter Gründe spricht für Unzufriedenheit; Gründe nicht erfinden.
+141|32:+|M|Starke Verbesserung als allgemeine positive Entwicklung; kein unbrauchbarer Kommentar.
+142|=|H|Keine Probleme und keine unfreundlichen Begegnungen sind positiv, nicht fehlende Erfahrung.
+143|=|H|Unkomplizierte schnelle Bearbeitung und kompetente Auskunft klar.
+144|=|H|Guter Preis, schlechter allgemeiner Service und schlechte Erreichbarkeit.
+145|38:+,4:+,6:-|H|Service und Beratung top sowie zu hohe Preise; gute Beratung statt unbelegter persönlicher Hilfsbereitschaft.
+146|32:+|H|Passt so wie es ist ist allgemeine positive Bewertung, nicht Sonstiges/Unbrauchbar.
+147|33:0|H|Wenig Nutzung ausdrücklich als Erfahrungsgrund.
+148|=|H|Freundlicher und guter allgemeiner Kundendienst explizit.
+149|32:+|Q|Sehr gute Beziehung oder sehr gute Berichte? Mehrdeutiges rapports; 35 wirkt vorschnell, Kontext fehlt.
+150|29:-|H|Hohe Führungssaläre betreffen Verwaltungskosten, keine unbegründete Restkategorie.
+151|35:0|M|Unspezifischer Verbesserungsspielraum; gemeinsame Auffangregel erforderlich.
+152|22:+|M|Gute Beziehung zu Leistungserbringern; dritter Akteur ausdrücklich Thema. Abgrenzung zur Kassenorganisation prüfen.
+153|16:0,26:+|M|Nähe zur Agentur und gesunde/solide Kasse plausibel; Nähe könnte auch abstrakte Kundennähe meinen.
+154|6:+,15:+|H|Prämien explizit okay positiv; gute Reaktivität als positive Antwortgeschwindigkeit ergänzen.
+155|6:-|H|Immer teurer ist ausdrücklich negative Prämienentwicklung.
+156|32:0|H|Ausdrücklich positive und negative persönliche Erfahrungen, insgesamt gemischt ohne Vorrang.
+157|=|H|Einzelnes Satzzeichen ohne Inhalt entspricht Keine Angabe.
+158|=|H|Guter schneller praktischer Service; praktische/einfache Abwicklung plausibel als 5.
+159|15:+,4:+|H|Schnell und kompetent geregelt; keine spezifische Abrechnung, zusätzliche allgemeine Zufriedenheit oder Einfachheit behauptet.
+160|29:-|H|Werbekosten, Boni und Managementsaläre explizit kritisiert; Administration/Werbung.
+161|37:+,6:+,38:+|Q|Leistungen, Preis und Kommunikation stimmen; Kommunikation unter 38 bestätigen. Paket bezieht sich hier auf gemeinsame Bewertung, nicht zwingend Produktangebot 9.
+162|18:+,4:-|M|Zahlen Leistungen, geben aber nur eingeschränkt Auskunft; Beratungsinformation negativ. Art der Auskunft intern prüfen.
+163|32:+,38:-,1:-|H|Allgemein okay und schlechter Kundendienst/Kundenorientierung; Kundenfreundlichkeit gemäß Regel 1 statt automatisch Höflichkeit 3.
+164|4:+,16:-|M|Effizient, aber unpersönlich; Kompetenz und persönliche Betreuung plausibel, spezifischer Lösungsprozess nicht erläutert.
+165|27:0|M|Bloße aktuelle Zugehörigkeit ohne Dauer oder Qualitätswertung.
+166|34:0|M|Vorerst nichts zu beanstanden kann Keine Angabe oder implizite Zufriedenheit bedeuten; nach bestätigtem Rien-à-déclarer-Prinzip vorläufig 34.
+167|12:-|Q|Bon-System kann Überweisungsschein im alternativen Modell oder anderer Gutscheinprozess sein. Nicht ohne Kontext als Produktqualitätskritik behandeln.
+168|=|H|Preis und Leistungen explizit korrekt/gut, beide positiv.
+169|35:0|M|Unspezifische Verbesserungsmöglichkeiten ohne Fachthema.
+170|35:0|M|Allgemeines besser-geht-immer ohne konkreten Aspekt.
+171|32:0|H|Zugehörigkeitsdauer ausdrücklich genannt, keine positive Textwertung.
+172|35:0|H|Persönliche Einschätzung ohne inhaltliche Bewertung.
+173|33:0|H|Kaum Leistung bezogen und ausdrücklich nicht bewertbar.
+174|6:+,18:+,29:+|M|Angemessener Preis, vollständige Übernahme und präzise Administration; keine spezifische Leistungsabrechnung für 21.
+175|=|H|Ausdrückliche allgemeine Zufriedenheit und negative Prämienentwicklung; frühere Prognose beschreibt hier Preisbeschwerde.
+176|30:-|H|Reformwunsch für gesamtes Grundversicherungssystem; Kritik am bestehenden System.
+177|6:-|H|Fehlender Skonto ist Rabattkritik und gehört zu Preiscode 6; Jahreszahlung nur Kontext.
+178|33:0|H|Seltene Nutzung belegt geringe Erfahrung; keine zusätzliche Zufriedenheit aus Score.
+179|1:-,15:-,2:-|M|Unfreundliche Kundenorientierung/Hilfsbereitschaft und nicht eingehaltene Rückmeldefristen; Hotline allein keine Erreichbarkeitskritik, Kostenübernahme nur Anfragekontext, ungelöster Fall nicht eindeutig.
+180|19:+,20:+|H|Schnelle übersichtliche Abrechnung; spezifischer Zeitcode statt zusätzlicher 15.
+181|32:+,33:0|M|Alles klappt, aber wenig Arztkontakte als begrenzte Erfahrung; Arzt selbst nicht bewertet, daher kein 22.
+182|35:0|H|Subjektives Empfinden ohne auswertbaren Sachinhalt.
+183|37:+,6:+|Q|Qualität und Preis gut; ist Produktqualität (9), Leistung allgemein (37) oder Beratung (4) gemeint? Nur Preis eindeutig.
+184|30:0|H|Alle Kassen gleich: allgemeiner Kassenvergleich ohne klare Wertung.
+185|32:+|M|Kasse hat sich verbessert: allgemeine positive Erfahrung; Image 26 nicht zwingend gemeint.
+186|35:0|H|Verweist nur auf eigenes Empfinden ohne bewerteten Aspekt.
+187|1:+,31:+,38:+,24:+,6:-|M|Zuhören, Entgegenkommen, guter Service/App und teuer; keine eigenständige Dauerbewertung oder explizite Kompetenz. Arrangieren kann Kulanz begründen.
+188|=|H|Guter allgemeiner Kundendienst sowie schnelle einfache Bearbeitung ausdrücklich getrennt.
+189|=|H|Ausdrücklich zufrieden, begrenztes Lob bleibt positiv.
+190|26:0|M|Größe und regionale Herkunft betreffen Image/Positionierung; keine Wertung aus KUZU.
+191|=|H|Kann mangels Krankheitsfällen nicht bewerten: Erfahrungscode 33 neutral.
+192|38:+,6:+,32:+|H|Guter Service, gute Preise und alles stimmt; keine konkrete korrekte Abrechnung für 21.
+193|33:0|M|Nur eingezahlt und unter Franchise geblieben; begrenzte Leistungserfahrung plausibel.
+194|=|H|Korrekte transparente Abrechnungen, guter Service, faire Prämien sind alle explizit.
+195|15:+,20:+,24:+|M|Rasche genaue Bearbeitung, Übersicht von Rechnungen/Gutschriften und gutes Portal; keine Rückerstattungsdauer, Personal-Kompetenz oder ausdrücklich korrekte Leistungsabrechnung genannt.
+196|13:-,4:-|M|Vertragsprobleme durch Berater betreffen Vertrag/Police und Beratungsqualität, nicht bloß allgemeinen Service.
+197|32:0|H|Über 20 Jahre Zugehörigkeit, keine explizite Bewertung.
+198|6:+|M|Arbeitgeber übernimmt Teil der Prämie als finanzieller Vorteil; Zahlungshäufigkeit/Prozess nicht Thema.
+199|19:+,36:+,2:+|H|Schnelle einfache Rückerstattung und Transparenz; kein zusätzlicher allgemeiner Zeitcode.
+200|32:+|H|Allgemeines gut mit Verbesserungsspielraum; keine konkrete Produkt- oder Imageeigenschaft.
+201|24:0,38:0|H|App und Kundenservice als bloße Nennungen gemäß bestätigter Kundenregel.
+202|18:+|M|Kasse erstattet trotz eigener Zahlungsschwierigkeiten; bisher negatives Übernahmesentiment widerspricht fortgesetzter Erstattung. Kulanz als Zusatz prüfen.
+203|33:0|H|Bisher keine eigentlichen Kontakte/Erfahrung ausdrücklich erwähnt.
+204|32:+|H|Läuft wie erwartet ist allgemeine positive Erfahrung.
+205|35:0|M|Unspezifische Verbesserungsmöglichkeit; keine doppelte Restkodierung.
+206|=|H|Agentur/Schalter in der Umgebung ohne explizite Wertung.
+207|15:+,38:+,1:-,29:-|H|Guter schneller Service, zu wenig Einsatz für Versicherte und hohe Imagepflegekosten; keine ausdrückliche Prämienkritik 6.
+208|19:-,5:-,25:-,17:-,15:-|M|Lange Erstattung, kompliziertes System, defekte App und wiederholte erfolglose Hilfe; 15 nur für wiederholtes Hilfeanfordern, nicht doppelt für Erstattung.
+209|=|H|Übersichtliche Website/App und einfacher allgemeiner Ablauf explizit.
+210|15:+,3:+|H|Schnelle freundliche Antworten über Telefon/Portal; Kanal allein keine Appbewertung oder allgemeines Servicelob.
+211|19:+,36:+|M|Problemlose schnelle Abrechnung; Einfachheit des Leistungsprozesses spricht für 36, nicht automatisch Korrektheit 21.
+212|32:+,26:+,6:-|M|Gute zuverlässige Krankenkasse und steigende Kosten; Zuverlässigkeit ausdrücklich auf Kasse, nicht Mitarbeiter bezogen.
+213|6:-|H|Preis als Problem ausdrücklich negativ.
+214|38:+,3:+,2:+,6:+|H|Guter freundlicher Service, Transparenz und explizit okay Preis-Leistung; okay ist Textwertung, nicht reine Preisnennung.
+215|24:0,37:0,6:+|H|Appfunktionen und Leistungsumfang ohne Präventionsbezug; reine Preisnennung bei KUZU 8 positiv.
+216|18:-,25:-,36:-|M|Abgelehnte Leistung, fehlerhafter Upload und komplizierter Rückforderungsweg; keine ausdrücklich rechnerisch falsche Abrechnung. Positiver Abschluss löscht anfängliche Kritik nicht.
+217|32:+|H|Beste Versicherung ist ausdrückliches allgemeines Lob, nicht unbrauchbar.
+218|32:+|H|Selten Probleme ist positive allgemeine Erfahrung.
+219|6:-|H|Nicht billig ist explizite negative Preisbewertung.
+220|32:+|H|Explizit zufrieden.
+221|6:-|M|Erhöhungen als isolierter Grund; Prämienbezug im Kontext plausibel, Art der Erhöhung nicht ausdrücklich benannt.
+222|=|H|Service/Kontakt ohne Wertung und bloße Reaktivitätsnennung; Sentiment neutral lassen, falls keine Schnelligkeitswertung.
+223|33:0|H|Noch nie damit zu tun gehabt: fehlende Erfahrung.
+224|27:0|M|Arbeitgeberbeziehung als sonstiger Grund; keine Zufriedenheit aus KUZU ableiten.
+225|=|H|Gute Website/App und eigenständiges allgemeines alles bestens.
+226|18:+,38:+|Q|Gut funktionierende Rückerstattung ohne Aussage zu Dauer/Einfachheit; 15/36 nicht belegt. Rückerstattung als 18 oder Prozessqualität 21 abgrenzen; Kommunikation/Information unter 38 bestätigen.
+227|15:+,5:+,14:0,29:0|M|Rasche einfache Abwicklung, telefonischer Zugang und Papierform; Papier ist Administration, nicht automatisch Prämienrechnung 7.
+228|9:-|M|Wechsel für bessere Versicherung spricht für unzureichendes Produktpaket; konkreter Leistungsumfang nicht benannt.
+229|=|H|Langjährige ausdrückliche Zufriedenheit, gute Leistungen und lukrativer Preis.
+230|2:+,26:+|M|Zuverlässigkeit/Vertrauen und solide Kasse; kein zusätzliches allgemeines Zufriedenheitslob ausdrücklich genannt. Bezug Mitarbeiter/Kasse intern abgrenzen.
+231|=|H|Kompetenz nur als Thema genannt, daher neutral trotz KUZU 10.
+232|29:-|H|Falscher Akteneintrag betrifft administrative Datenpflege, keine Leistungsabrechnung für 21.
+233|4:+,3:+,26:+,6:+|M|Professionell/kompetent, freundlich, starke Kasse und geringe Prämiensteigerung; kein eigenständiges Zufriedenheitslob 32.
+234|38:+,29:+,1:+|M|Kommunikation/Administration ohne Probleme, empathische Mitarbeiter; keine separate allgemeine Kassenbewertung. Kommunikationsthema vereinheitlichen.
+235|=|M|Zuverlässige unkomplizierte Abwicklung; Mitarbeiter-/Kassenbezug der Zuverlässigkeit nicht explizit, intern prüfen.
+236|24:0|Q|Digitalisierungsgrad ohne benannten Kanal; App/Portal (24), Website (23) oder Verwaltung (29)? Kein Sentiment aus Score ableiten.
+237|=|H|Guter allgemeiner Service und Geschwindigkeit explizit.
+238|=|H|Bloße Notwendigkeit einer Kasse ist kein konkreter Bewertungsaspekt.
+239|35:0|Q|Gérance des arrières sprachlich unklar; sind Zahlungsrückstände/Inkasso oder etwas anderes gemeint? Keine Mahnung ohne Beleg kodieren.
+240|35:0|H|Nicht erläuterte persönliche Gründe ohne Sachinhalt.
+241|34:0|M|Vorerst nichts zu sagen nach bestätigter Keine-Angabe-Regel; implizite Zufriedenheit nicht aus KUZU ergänzen.
+242|32:+|H|Explizit zufrieden.
+243|1:-|M|Fehlende tägliche Unterstützung spricht für mangelnde Hilfsbereitschaft; konkreter Leistungsbedarf nicht beschrieben.
+244|6:-|H|Teuer wie alle Kassen ist explizite Preisbeschwerde, kein unbrauchbarer Kommentar.
+245|35:0|H|Weil es so ist liefert keinen auswertbaren Aspekt.
+246|32:+|M|Alles funktioniert reibungslos: allgemeine Zufriedenheit; Einfachheit 5 nicht zwingend eigenständiger Aspekt.
+247|38:+,37:+,9:+|M|Guter Kontakt und Leistungen, individuell angepasstes Angebot; keine konkrete Kostenübernahme 18, Individualität eher Produkt 9 als Mitarbeiter 1.
+248|38:0|Q|Wechsel und Kommunikation ohne Wertung; unklar, ob Abschlussprozess 13 oder Servicekontakt 38 bewertet wird.
+249|6:+,24:0|H|Reine Prämiennennung bei KUZU 8 positiv; Onlinetool zusätzlich neutral.
+250|6:-|H|Immer teurer ist explizite negative Preisentwicklung.
+251|=|H|Erreichbarkeit, Anfragen- und Abrechnungsdauer ausdrücklich getrennt.
+252|6:+,38:0|H|Preis-Leistung bei KUZU 8 positiv, Kundenkontakt ohne Wertung neutral gemäß Kundenregel.
+253|14:-,24:-|M|Kontaktaufnahme und App verbesserungsbedürftig; keine ausdrücklich lange Antwortzeit. Kontaktaufnahme kann Erreichbarkeit betreffen.
+254|35:0|H|Weil es so ist ohne inhaltliche Begründung.
+255|32:+,5:+,14:+,2:+|M|Eigene Kasse zufriedenstellend, einfach, klare Politik und direkt erreichbar. Keine explizite Leistungsabrechnung oder Produktbewertung; allgemeine Vergleichskritik nicht automatisch 30.
+256|=|H|Teuer und wenige Leistungen mit hoher Franchise; beide negativen Aspekte ausdrücklich.
+257|33:0|H|Keine Krankheit und deshalb keine Probleme: ausdrücklich fehlende Leistungserfahrung statt Unbrauchbar.
+258|33:0|M|Gerade zur CSS gewechselt; geringe Erfahrung nur aus kurzer Dauer vermutet und nicht automatisch setzen.
+259|15:+,21:+,32:+,30:-|M|Gute Erstattungsabwicklung ohne Dauerbewertung, schnelle Antworten und allgemeine Zufriedenheit; Kassen in der Schweiz allgemein teuer spricht für 30 statt eigener Preiscode 6. Prozessqualität 21 intern prüfen.
+260|14:+,3:+,24:+,19:+,36:+|H|Einfacher Kontakt, Freundlichkeit, gute App und schnelle einfache Auszahlung; allgemeine Einfachheit 5 nicht doppelt für Erstattung.
+261|15:+,5:+,2:+,4:+|H|Schnell und unkompliziert, seriöse kompetente Beratung: Seriösität der Beratung unter 2 statt Kassenimage.
+262|32:+|H|Besser geht nicht ist allgemeines positives Spitzenlob.
+263|38:+|Q|Immer gute Kommunikation ist positiv; einheitliche Zuordnung zu allgemeinem Service bestätigen.
+264|27:0|M|Arbeitgeberbeziehung ist sonstiger Grund, keine konkrete Qualitätsbewertung.
+265|24:0|Q|Appansicht klar; Rechnungen können im App-Kontext stehen oder eigenständiger Abrechnungshinweis sein. Ohne Details keinen weiteren Code erfinden.
+266|15:+,4:+,10:0|H|Schnelle kompetente Rückmeldung und zusätzlich Active-Programm als Präventionsthema ohne eigene Wertung.
+267|24:0|M|Vollständig digital deutet auf digitales Portal; Kanal nicht ausdrücklich genannt, Neutral beibehalten.
+268|=|H|Preis und Kundenservice sollen besser werden: beide explizit kritisch trotz einleitendem rien à dire.
+269|32:0|Q|Bis letztes Jahr keine Probleme, danach angedeutete Probleme: aktuelles Gesamtsentiment unklar. Nicht pauschal positiv ergänzen.
+270|32:+|H|C bien ist klares allgemeines Lob trotz Schreibfehler.
+271|=|H|Anfragen und Rechnungen ausdrücklich schnell: getrennt 15 und 19.
+272|34:0|H|R.A.S. bedeutet rien à signaler, entspricht bestätigtem Keine-Angabe-Prinzip.
+273|16:0|M|Nähe zur Wohnung deutet Vor-Ort-Agentur an, diese wird aber nicht ausdrücklich genannt; keine Wertung aus Score.
+274|30:-|H|Kritik am Versicherungszwang allgemein, nicht konkrete Unzufriedenheit mit eigener Kasse.
+275|31:+|Q|Flexibilität bei Rechnungen könnte Kulanz (31), Zahlungsmodalitäten (7) oder einfacher Prozess sein. Kontext fehlt.
+276|33:0|H|Selten krank: geringe Leistungserfahrung, keine Qualitätsbewertung.
+277|35:0|M|Regulär ohne Objekt ist keine eindeutige fachliche Wertung.
+278|=|H|Wenig Erfahrung ausdrücklich, zugleich schnelle Rückzahlung und Antwort; alle Aspekte getrennt.
+279|18:-,31:-,15:-|H|Unvollständige Übernahme, fehlende Kulanz und lange Reaktion auf Onlineformular; Arzt wird nur als Verordner erwähnt, keine Hotline-Erreichbarkeit.
+280|32:0|H|Immer bei CSS ist langjährige Zugehörigkeit ohne ausdrückliches Lob.
+281|32:+,5:+|M|Keine Probleme und abgebrochenes reibungslos; allgemeine Zufriedenheit klar, Einfachheit intern prüfen.
+282|=|H|Unkompliziert und gutes Preis-Leistungs-Verhältnis im Vergleich ausdrücklich.
+283|19:-,21:-|H|Langsame fehlerhafte Rechnungsbearbeitung: spezifische Dauer 19 statt 15, Fehler 21.
+284|35:0|M|Niemand perfekt ohne konkrete Kassenbewertung; Auffangregel vereinheitlichen.
+285|37:+,6:+,19:+,21:+|H|Gute Leistungen/Preis und schnelle korrekte Zahlungen; kein Produktangebot 9, Zeit spezifisch 19.
+286|19:+,36:+,24:0|M|Einfache schnelle Rückerstattung über App; keine zusätzliche generelle Antwortzeit. App als Kanal neutral, nicht automatisch mitgelobt.
+287|32:-|H|Unspezifisch manchmal mangelhaft ist allgemeine negative Bewertung; Servicebezug fehlt.
+288|18:-|H|Verweigerung von Zusatzversicherungsleistungen ist konkrete negative Leistungsübernahme.
+289|35:0|H|Bauchgefühl ohne verwertbaren Aspekt.
+290|38:-|Q|Kommunikation soll besser sein: negativ; allgemeine Servicezuordnung bestätigen.
+291|6:+,38:0|H|Preis-Leistung bei KUZU 9 positiv, Kundendienst neutral; keine zusätzliche Produktqualitätsaussage 9.
+292|24:0,10:0|Q|Portal klar; digitale Begleitangebote sind nur bei Präventionsbezug 10. Art der Begleitangebote offen.
+293|6:+,38:0|H|Reine Preisnennung bei KUZU 9 positiv; Kundendienst ohne Wertung neutral.
+294|32:+|H|Schreibfehler für keine Probleme: allgemeine positive Erfahrung.
+295|18:+,36:+|H|Verursachte Kosten wurden übernommen und unbürokratisch erledigt; hohe Kosten sind keine Prämienkritik, keine Dauer oder Korrektheit behauptet.
+296|26:+|M|Langlebig/etabliert als Imageeigenschaft der Kasse; kann auch lange Kundendauer meinen, intern prüfen.
+297|34:0|M|Nichts zu beanstanden nach bestätigtem Keine-Angabe-Prinzip; Abgrenzung zu positiver Zufriedenheit vereinheitlichen.
+298|26:-|M|Diebe/bösgläubig ist negative Glaubwürdigkeits-/Imagebewertung der Kasse, keine konkrete Preisaussage.
+299|35:0|M|Allgemeines Verbesserungspotenzial ohne konkreten Versicherungsaspekt.
+300|19:+,18:-|H|Schnelle Erstattung und zunehmend nicht gedeckte Medikamente; 15 nicht für denselben Erstattungsvorgang.
+301|27:0|M|Unternehmens-/Tochtergesellschaftshistorie als sonstiger Grund, ohne klare Wertung.
+302|6:+|H|Bloße Prämiennennung bei KUZU 10 gemäß Kundenregel positiv.
+303|33:0|H|Wenig Bedarf an Versicherung belegt geringe Nutzungserfahrung.
+304|6:+,18:0|H|Tarif bei KUZU 8 positiv, Übernahme ohne Wertung neutral.
+305|38:+,18:+,19:+,14:0|Q|Service erfüllt Erwartungen, gute Übernahme, schnelle Erstattung und Verfügbarkeit. Kommunikation unter 38 und unbewertete disponibilité unter 14 bestätigen; keine persönliche Orientierung oder allgemeine Antwortdauer belegt.
+306|6:-|H|Zu teuer wie alle ist explizite Preisbeschwerde.
+307|32:0|M|Durchschnitt als allgemeine neutrale Bewertung, keine konkreten Aspekte.
+308|35:0|H|Diverses ohne erläuternde Inhalte.
+309|4:-,18:-|M|Fehlende Beratung zur Unfallfranchise und Kritik am Selbstbehalt; ungelöstes Anliegen nicht ausdrücklich beschrieben.
+310|6:+,37:+,10:+|H|Gute Preise/Leistungen und Bonus für gesundes Verhalten; Präventionsnutzen, keine technische App-/Usabilitywertung.
+311|=|H|Kompetenz, Freundlichkeit und Kundenorientierung ausdrücklich.
+312|34:0|M|Hd ohne erkennbaren Sinn als unverständliche Eingabe; keine Fachbewertung.
+313|18:+|H|Zahlen immer ist positive Leistungsübernahme, keine Aussage zur Geschwindigkeit.
+314|35:0|M|Unspezifisches Verbesserungspotenzial; gleiche Auffangregel anwenden.
+315|32:0|M|Gewohnheit als bestehende Kundenbindung ohne ausdrückliche Wertung.
+316|32:+|H|Keine Schwierigkeiten erlebt ist allgemeine positive Erfahrung; nicht fehlende Erfahrung oder unbrauchbar.
+317|32:0|M|Kennt nur diese Kasse: Zugehörigkeit ohne Wertung; fehlende Erfahrung mit anderen Kassen ist nicht automatisch 33 für eigene Kasse.
+318|33:0|H|Keine Leistungsanträge als ausdrücklicher Grund für fehlende Beurteilungserfahrung.
+319|34:0|H|Nichts Besonderes entspricht bestätigter Keine-Angabe-Regel.
+320|9:0|M|Versicherungsform als Produktnennung; alternatives Modell 12 nur mit konkretem Modellbezug.
+321|32:+|M|Grundsätzlich läuft es, einzelner nicht erläuterter negativer Fall; kein spezifischer Zusatzcode belegbar.
+322|32:+|H|Ça va ist begrenztes, aber positives allgemeines Urteil; KUZU nicht übertragen.
+323|32:+|H|Keine Probleme über Jahre ist positive allgemeine Erfahrung.
+324|35:0|H|Bloßes Empfinden ohne bewerteten Sachinhalt.
+325|35:0|H|Darum liefert keine inhaltliche Aussage.
+326|32:+,37:+,4:+|H|Seit sechs Jahren ausdrücklich zufrieden mit Leistungen und Beratung; kein Arzt-/Leistungserbringerbezug oder allgemeines Servicethema zusätzlich.
+327|35:0|H|Rechenformel zur Note ohne Versicherungsaspekt.
+328|36:-|M|Umständliche Verrechnung/Leistungshandhabung betrifft Prozess, keine explizite fehlende Transparenz des Dokuments.
+329|35:0|H|Wahrheit ohne Objekt oder fachliche Bewertung.
+330|34:0|H|Isolierte Zahl ohne thematische Aussage analog vorhandener numerischer Keine-Angabe-Regeln.
+331|1:0|H|Kundenorientierung gehört laut Leitfaden zu 1, nicht allgemeinem Service.
+332|38:+|Q|Gute Kommunikation klar positiv; allgemeine Servicezuordnung bestätigen.
+333|35:0|M|Unspezifisches besser-geht-immer; Auffangregel einheitlich.
+334|32:0|H|Gemischte Erfahrung ist Erfahrung, nicht fehlende Erfahrung; allgemeines neutrales Urteil.
+335|1:+|Q|Unterstützung in vielen Aspekten ohne Übernahmebezug; persönliche Hilfsbereitschaft oder allgemeine Leistungen? Kein 18 ohne Zahlungsbezug.
+336|35:0|M|Unspezifisches Verbesserungspotenzial ohne Themenbezug.
+337|32:-|M|Monatelange Probleme als allgemeine negative Erfahrung; ungelöstes konkretes Anliegen nicht ausreichend beschrieben.
+338|1:+,4:+|H|Persönliche gute Beratung, keine ausdrückliche kontinuierliche Ansprechperson für 16.
+339|=|H|Persönliche Ansprechperson, Kompetenz und schnelle Antwort ausdrücklich.
+340|26:+|H|Etabliert als positive Image-/Stabilitätswahrnehmung.
+341|10:0|H|Sport-/Langlaufkosten betreffen Prävention; keine Erstattungsdauer und kein zusätzlicher allgemeiner Übernahmecode.
+342|27:0|M|Bloße aktuelle Versicherung als sonstiger Grund ohne Wertung oder Dauer.
+343|32:0,38:0|Q|Verbundenheit und Informationen als Themen; Informationen könnten Beratung, Kommunikation oder Administration betreffen.
+344|24:0|Q|Digitalisierung ohne Kanal oder Wertung; Abgrenzung Portal 24, Website 23 und Administration 29 offen.
+345|32:+|M|Kein Verbesserungswunsch als positive Gesamtbewertung; nicht bloß keine Angabe, intern gegen Keine-Angabe-Regel abgrenzen.
+346|13:-|Q|Probleme beim Wechsel können Antrag/Police, Modellwechsel oder Leistungsfragen betreffen. Abschlussprozess 13 nur vorläufig.
+347|15:+|H|Ausführungsgeschwindigkeit entspricht bestätigter unspezifischer Schnelligkeitsregel.
+348|6:-|H|Hoher Tarif ausdrücklich negativ, unabhängig vom Score.
+349|15:+,14:0|M|Schnelligkeit positiv; Verfügbarkeit nur genannt und daher neutral, genaue Kontaktart offen.
+350|15:-|H|Berater braucht zu lange zum Antworten: klare negative Antwortzeit.
+351|=|H|Kompetent und schnell ausdrücklich positiv.
+352|32:0|H|Explizit weder positiv noch negativ: allgemeine neutrale Bewertung.
+353|1:+,4:+|M|Menschlich und effizient als Kundenorientierung und Kompetenz; genaue Arbeitssituation nicht beschrieben.
+354|32:0|M|Teilweise zufrieden und Verbesserungsbedarf ohne Vorrang; gemischte allgemeine Bewertung neutral vertretbar.
+355|6:-,24:+,3:+,5:+|M|Preis trotz Vergleich zu teuer; App einfach, Kundendienst nett. Kein zusätzliches allgemeines Servicelob ohne getrennte Aussage.
+356|32:0|H|Ausdrücklich in manchen Bereichen zufrieden, anderen nicht; allgemeine gemischte Bewertung statt unbrauchbar.
+357|34:0|H|Xx ist Platzhalter ohne Inhalt.
+358|10:0|H|Active365-Programm ist Prävention; bloße Nennung neutral.
+359|=|H|Explizit zu teuer und schlechtes Preis-Leistungs-Verhältnis; negativer Preiscode ausreichend.
+360|32:+|H|Nie Probleme mit CSS ist allgemeine positive Erfahrung.
+361|20:+,21:+|M|Übersichtlichkeit explizit; gut kann positive Abrechnungsqualität bedeuten, aber Korrektheit nicht wörtlich. 21 intern prüfen.
+362|=|M|Einfache Onlinehandhabung, schnelle Bearbeitung/Rückzahlung und teuer; 15 nur behalten, wenn Bearbeitung getrennte Anfragen meint.
+363|=|H|Allgemein gute Kasse und ausdrücklich unerfreuliche Prämiensteigerungen.
+364|21:+,7:+|Q|Gute Abrechnungen und Zahlungsverkehr; betrifft 7 Prämienzahlung oder Erstattungen? Ohne Kontext nicht sicher doppelt zuordnen.
+365|35:0|M|Braucht nur eine Kasse, Kritik an Zusatzaktivitäten ohne benanntes Thema; keine konkreten Zusatzleistungen erfinden.
+366|=|H|Ausdrücklich sehr zufrieden, nicht erläuterte Einschränkung liefert keinen Zusatzcode.
+367|32:+|H|Passt zur Zeit ist allgemeine positive Passung, nicht doppelte Restkategorie.
+368|=|H|Teuer, insgesamt okay sowie einfaches Portal und einfacher Wechsel ausdrücklich.
+369|32:+,33:0|H|Keine Einwände und selten genutzt: allgemeine positive Bewertung plus geringe Erfahrung getrennt.
+370|6:-|H|Immer teurer ist klare negative Preisentwicklung.
+371|5:+,38:+|H|Einfache logische funktionierende Prozesse/Services; keine Schnelligkeit für 15 behauptet.
+372|27:0|M|Bloß Kunde sein ohne weitere Bewertung oder Dauer.
+373|32:+,5:-|H|Okay als allgemeine positive Bewertung, zugleich explizit kompliziert.
+374|15:+|M|Réactivité als Reaktionsschnelligkeit positiv analog bestätigter Schnelligkeitsregel; Abgrenzung zu neutraler Themennennung intern prüfen.
+375|32:+,18:-,6:-|H|Ausdrücklich allgemein zufrieden, fehlende Brillenkostenübernahme und belastender Preis/Selbstbehalt; Kassenimage nicht separat behauptet.
+376|6:+,15:+,19:+|H|Reine Preisnennung bei KUZU 10 positiv, schnelle Antworten und Erstattungen getrennt.
+377|=|H|Zu lange Erstattungs- und Antwortzeiten ausdrücklich getrennt.
+378|32:+|H|Passt mir ist ausdrückliche positive allgemeine Bewertung.
+379|34:0|H|Rien a dire als bestätigtes Keine-Angabe-Prinzip, keine Zufriedenheit aus KUZU erfinden.
+380|33:0|M|Bedingtes Lob nur bei geringer Krankheit deutet begrenzte Nutzungserfahrung; tatsächliche eigene Erfahrung nicht ausdrücklich genannt.
+381|35:0|H|Jeder muss selbst entscheiden ohne eigenen bewerteten Aspekt.
+382|9:0|H|Zahnversicherung der Kinder ist konkrete Produktnennung ohne Übernahme-/Ablehnungsaussage.
+383|33:0,19:+,36:+|H|Wenige Kontakte, schnelle unkomplizierte Zahlung ausdrücklich; keine Korrektheitsbehauptung und keine separate allgemeine Antwortzeit.
+384|1:+|M|Stehen hinter einem als Unterstützung/Kundenorientierung; Mitarbeiter- oder Unternehmensebene offen.
+385|=|H|Leistungsübernahme bloß genannt, neutral.
+386|4:0,1:0|M|Beratung und Betreuung als bloße Themen ohne Wertung; Beratung 4 und individuelle Betreuung 1 prüfen. KUZU 10 nicht übertragen.
+387|31:+,32:+|M|Sehr kulante angenehme Kasse und für einen da; 1 nur bei persönlicher Mitarbeiterunterstützung, 38/5 nicht ohne Beleg hinzufügen.
+388|=|H|Guter allgemeiner Kundendienst und Schnelligkeit explizit.
+389|24:0,18:0|Q|App klar, Auszahlungen ohne Zeitbezug; Übernahme 18 oder Rückforderungsprozess 36? Bisheriger Zeitcode 19 nicht belegt.
+390|9:0|H|Zusatzversicherung als Produktnennung ohne Wertung.
+391|32:0|H|Mal gut, mal schlecht ohne Leistungsthema: allgemeine gemischte Bewertung.
+392|32:+|H|Okay, aber nicht mehr ist begrenztes positives Allgemeinurteil.
+393|15:+,5:+,9:+|M|Schnelle unkomplizierte Abwicklung und tolle Zusatzangebote; keine Erstattungsdauer, Präventionsbezug der Angebote nicht benannt.
+394|=|H|Freundlichkeit sowie schnelle Anliegen- und Rechnungsbearbeitung explizit.
+395|=|H|Sofortige Antworten und verfügbare Ansprechperson; Leitfaden 1 nennt verfügbar/für mich da. Kontinuität für 16 nicht zusätzlich unterstellen.
+396|18:+|M|Zahlt meistens ist positive Übernahme mit Einschränkung; keine Dauerbehauptung.
+397|6:-,37:+|H|Teurer und ausdrücklich mit Leistungen zufrieden; keine weitere eigenständige Kassenbewertung für 32.
+398|15:+,4:+|H|Gute schnelle Beratung; kein eigenständiges allgemeines Servicelob zusätzlich.
+399|=|H|Guter schneller Service, schnelle Abrechnung und persönliche Vor-Ort-Agentur ausdrücklich.
+400|32:0,26:+|M|Langjährige zuverlässige Beziehung zur Kasse; keine explizite positive Zufriedenheit und kein Mitarbeiterbezug für 2.
+401|=|H|Gutes Preis-Leistungs-Verhältnis sowie schnelle verlässliche Antworten ausdrücklich.
+402|34:0|M|Nichts Schlechtes zu melden als Keine-Angabe-Variante; Abgrenzung zu impliziter Zufriedenheit vereinheitlichen.
+403|32:0|H|Mitigé ist gemischte allgemeine Bewertung.
+404|32:+,18:+,26:+|M|Nie Schwierigkeiten, ehrliche Leistungsübernahme; Ehrlichkeit der Kasse statt Mitarbeitercode 2, kein zusätzlicher Aspekt aus demselben Wort ableiten.
+405|30:0|H|Alle gleich betrifft Krankenversicherungslandschaft ohne klare Wertung.
+406|26:-|M|Diebe als negatives Kassenimage/Glaubwürdigkeit, kein konkret beschriebener Preis oder Betrugsfall.
+407|10:+|H|Geld durch Gehen als expliziter Präventionsbonus positiv, ohne technische Appbewertung.
+408|6:-|H|Très chère ist klare negative Preisbewertung.
+409|32:+|H|Keine Probleme als allgemeine positive Erfahrung.
+410|32:+|H|Okay, aber nicht mehr ist begrenztes positives Allgemeinurteil, nicht unbrauchbar negativ.
+411|21:+|H|Abrechnungen funktionieren immer: positive Abwicklungsqualität; keine Zeit-/Transparenzbehauptung.
+412|18:0|Q|Abwicklung und Auszahlung ohne Dauer: Übernahme 18 oder Rückforderungsprozess 36? Zeitcode 19 nicht belegt.
+413|38:0,9:0|H|Kundenservice und Angebot eigenständig genannt, ohne Wertung.
+414|34:0|H|Unverständliche Zeichenfolge ohne Inhalt.
+415|=|H|Portal ermöglicht einfache Rechnungs-/Rückerstattungsabwicklung: App und spezifisch einfacher Rückforderungsprozess.
+416|38:+|H|Sehr gute Dienstleistung ohne eigenständige allgemeine Kassenbewertung; 32 nicht automatisch ergänzen.
+417|35:0|M|Ja sehr ohne Bezugswort ist keine eindeutig positive Zufriedenheit; vollständiger Fragetext könnte Bedeutung klären.
+418|32:0|H|Über 40 Jahre Kundin, ohne explizites Lob.
+419|9:0|H|Nur Grundversicherung als Produktumfang ohne Wertung.
+420|31:-|M|Sehr streng spricht für geringe Kulanz der Kasse; könnte auch Aufnahmebedingungen betreffen, intern prüfen.
+421|35:0|H|Weil es so ist ohne inhaltliche Aussage.
+422|35:0|M|Unspezifischer Verbesserungsspielraum ohne Fachthema.
+423|=|H|Unnötig kompliziert ist ausdrückliche negative Einfachheitsbewertung.
+424|=|H|Viel Deckung durch Zusatzversicherung und ausdrücklich teuer.
+425|=|H|Tolle Angebote und gutes Preis-Leistungs-Verhältnis.
+426|6:+,19:+,31:+|M|Gesamtpreis-Leistung ausdrücklich gut trotz teurerem Vergleich; rasche kulante Rechnungs-/Kostengutsprache, keine einfach genannte Rückforderung 36.
+427|6:+,19:+,21:+,15:+,23:+,24:-|M|Günstig, gute pünktliche Abrechnung, schnelle Antworten, gute Website und schlechteres Kundenportal. Korrektheit statt unbelegter Transparenz 20 prüfen; Login allein noch kein technischer Defekt 25.
+428|2:+,6:+,15:+,5:+|M|Zuverlässigkeit, solide Preis-Leistung und schnelle effiziente Bearbeitung; keine spezifische Rückerstattungsdauer oder explizite Beratungskompetenz.
+429|35:0|H|Vibe ohne benannten fachlichen Aspekt.
+430|27:0|M|Familienzugehörigkeit als sonstiger Grund, keine Dauer-/Qualitätswertung.
+431|24:+,38:+,19:+|H|Gute einfach bedienbare Plattform, guter Telefonservice und schnelle Erstattung; Bedienbarkeit nicht zusätzlich allgemeine Einfachheit 5.
+432|35:0|M|Unspezifisches Verbesserungspotenzial ohne konkretes Thema.
+433|35:0|M|Nichts ist perfekt ohne fachlichen Bezug; Auffangregel einheitlich.
+434|4:+|Q|Zéro blabla kann klare effiziente Kommunikation, Unkompliziertheit oder bloßen Slogan meinen; kein sicherer Fachcode ohne Kontext.
+435|32:-|H|Hatte bessere Kasse erwartet: enttäuschte allgemeine Erwartung.
+436|27:-|M|Abgelehnte eigene IT-Unterstützung als sonstiger negativer Grund; keine Versicherungsleistung oder Kundenservicequalität ableiten.
+437|=|H|Einfache und schnelle Erledigung von Anliegen explizit.
+438|35:0|H|Weil es so ist ohne konkreten Versicherungsaspekt.
+439|9:-|Q|Tarif anpassen schwierig: Produkt-/Modellanpassung (9/12), Prämienhöhe (6) oder Änderungspraxis (5)? Sachverhalt nicht eindeutig.
+440|19:+,36:+|M|Schnelle einfache Rechnungsabwicklung: spezifische Dauer und Prozess; allgemeine Einfachheit/Anfragenzeit nicht doppeln.
+441|33:0|M|Vermutlich ich bin gesund, aber Textfehler und Fragment; geringe Erfahrung nur unter Vorbehalt.
+442|26:+|H|Gute Rückmeldungen gehört ist positives Fremdbild/Image, keine eigene Leistungserfahrung.
+443|9:0|Q|Premium als Produkt/Versicherungsstufe oder bloßes Fragment? Ohne Kontext nicht sicher fachlich verwertbar.
+444|33:0|H|Seltene Nutzung ausdrücklich; geringe Erfahrung neutral.
+445|35:0|M|Früherer Fall ohne Beschreibung oder erkennbare Richtung der Meinungsänderung.
+446|=|H|Gute Ansprechperson ist ausdrücklich positives Ansprechpartner-Thema.
+447|=|H|Familienangebot als Produktnennung ohne Wertung.
+448|24:-|M|Nur digital möglich als kritisch formulierte Kanaleinschränkung; konkreter Kanal offen, nicht automatisch technischer Defekt.
+449|1:-|H|Langjährige Kunden werden nicht ernst genommen: klare negative Kundenorientierung, nicht automatisch fehlender Treuerabatt.
+450|18:0,29:0|H|Kostenübernahme und administrative Abwicklung sind verwertbare Themen ohne Wertung.
+451|=|H|Allgemeine Leistungen bloß genannt neutral.
+452|32:+|H|Beste Versicherung als eindeutiges allgemeines Lob trotz Schreibfehler.
+453|35:0|M|Weil es so stimmt ohne konkretes Lob; keine allgemeine Zufriedenheit aus KUZU ableiten. Originalfrage könnte Kontext liefern.
+454|19:+,36:+|M|Schnelle unbürokratische Kostengutsprachen/Rechnungsabwicklung; allgemeine 15/5 nicht zusätzlich für denselben Leistungsprozess.
+455|37:0|Q|Gesamter Serviceumfang kann Leistungsangebot (9/37) oder allgemeiner Service (38) bedeuten; bisheriger Produktcode nicht sicher.
+456|32:0|H|Moyennement content als mäßig/gemischt zufrieden, neutraler Gesamtcode.
+457|4:-|H|Überlastung und KI-Antworten statt konkreter Antworten kritisieren Auskunfts-/Lösungsqualität; kein technischer Appfehler.
+458|6:-|H|Chère ist ausdrückliche negative Preisbewertung.
+459|32:+|H|Ils sont bien ist allgemeine positive Kassenbewertung, keine spezielle Imageeigenschaft.
+460|=|H|Immer teurere Prämien ausdrücklich negativ.
+461|32:+|M|Zufrieden ausdrücklich trotz abgebrochener Begründung; kein weiterer Code aus Fragment.
+462|35:0|M|Unspezifisches Verbesserungspotenzial ohne benannten Bereich.
+463|26:-|M|Negative Wahrnehmung des CEO als Kassenimage; keine Salär-/Verwaltungskosten ohne Textbeleg hinzufügen.
+464|6:-|H|Très chère ist klare negative Preisbewertung.
+465|15:+,3:+,19:+,36:+|H|Angenehme schnelle Kontakte und einfache schnelle Erstattung getrennt; Rückerstattungseinfachheit nicht zusätzlich 5.
+466|38:+,5:+,7:+|Q|Gute unkomplizierte Betreuung und flexible Rechnungszahlung; zahlt Kunde Prämien (7) oder Kasse Leistungen (18/31)? Bisheriger Übernahmecode nicht gesichert.
+467|34:0|H|Unverständliche Zeichenfolge ohne verwertbaren Inhalt.
+468|1:-,26:-|M|Zu wenig Unterstützung und unsoziale Kasse; negative Kundenorientierung und Image, konkrete Leistungsverweigerung nicht beschrieben.
+469|10:+|H|Bewegungsmotivation und Punktebonus sind Präventionsnutzen; keine Bedienbarkeit oder technische Appbewertung für 24.
+470|=|H|Kompetente freundliche Beratung explizit.
+471|35:0|M|Niemand perfekt ohne konkreten Versicherungsaspekt.
+472|6:+,24:0|Q|Preis-Leistung bei KUZU 9 positiv, Onlineabwicklung neutral. Digitaler Auftritt kann Website 23 meinen; nur bei bestätigtem Websitebezug zusätzlich vergeben.
+473|4:+,15:+|H|Gute schnelle Bearbeitung als Lösungsqualität und Antwortdauer; unkompliziert/einfach wird nicht behauptet.
+474|35:0|M|Verifiziert ohne Objekt liefert keinen klaren Versicherungsaspekt.
+475|6:-|H|Immer teurer und bald unbezahlbar ist klare negative Preisbewertung.
+476|34:0|H|Unverständliche Zeichenfolge ohne Inhalt.
+477|10:0|H|Active365-Bonusprogramm als Präventionsthema, ohne explizite Wertung.
+478|=|H|Guter allgemeiner Service und Schnelligkeit explizit.
+479|15:+,5:+,18:-|H|Schnelle einfache Bearbeitung und mühsame Zusatzleistungsdeckung; keine ausdrücklich eingeschränkte Aufnahme/Gesundheitsprüfung für 11.
+480|32:+|H|Assez content trotz Tippfehler: ziemlich zufrieden, allgemeines positives Urteil.
+481|=|H|Kurze Zahlungs- und Antwortfristen ausdrücklich getrennt.
+482|16:0|Q|Prox vermutlich Nähe; kann Agentur vor Ort oder Nähe allgemein bedeuten. Fragment vor endgültiger Regel klären.
+483|32:+|H|Ça me va bien ist positive allgemeine Passung.
+484|4:+,6:-|M|Effizient und teuer; keine allgemeine Leistung 37 ausdrücklich genannt, Lösungseffizienz unter 4 plausibel.
+485|9:-|Q|Zeitweise Probleme mit Zusatzversicherung ohne konkrete Art: Produkt (9), Übernahme (18) oder Aufnahme (11)? Text ist verwertbar, aber Fachzuordnung offen.
+486|5:-|M|Keine Erleichterungen als Kritik an Einfachheit; könnte auch fehlende Kulanz oder Zahlungsoptionen meinen, intern prüfen.
+487|24:-|H|myHelsana-System ist lästig als negative Portalbewertung; technischer Defekt nicht ausdrücklich genannt.
+488|4:+|H|Mitarbeiter erklärt sehr gut: klare positive Beratungsqualität, nicht unbrauchbar.
+489|18:-|H|Ablehnung eines Medikaments ist negative Leistungsübernahme, nicht neutral.
+490|14:-,12:-,37:0|H|Schlecht erreichbarer Kundendienst/Telmed und Leistungen bloß genannt; kein eigenständiges allgemeines Servicelob/-tadel zusätzlich zum konkreten Erreichbarkeitsaspekt.
+491|1:-,3:-,4:-|H|Abweisende unfreundliche Mitarbeiterin und schlechte Auskünfte; ungelöstes Anliegen nicht beschrieben, kein allgemeiner Zusatzservice für dieselben Details.
+492|32:+,6:-,8:-,11:-|M|Allgemein zufrieden, teuer, Mahnung und dadurch eingeschränkte Zusatzaufnahme; Aufnahmebeschränkung 11 ergänzen, konkrete Produktart intern prüfen.
+493|38:+,4:+,5:+,6:-,18:-|M|Guter professioneller einfacher Service, steigende Prämien und unfaire Kostenbeiträge außerhalb Agglomeration. Letztere als Leistungsübernahme 18 vorläufig, Art des Beitrags prüfen.
+494|15:+|H|Assez réactif als positive Reaktionsgeschwindigkeit analog bestätigter Schnelligkeitsregel.
+495|35:0|M|Unspezifisches besser-geht-immer ohne Fachthema.
+496|15:+,4:+,38:+|M|Korrekte schnelle allgemeine Abwicklung und guter Kundendienst; kein expliziter Leistungsabrechnungsbezug für 21.
+497|35:0|H|Gefühl ohne erläuterten Aspekt.
+498|33:0|H|Seltene Nutzung ausdrücklich, geringe Erfahrung neutral.
+499|=|H|Schnell, zuverlässig, kompetent und freundlich ausdrücklich.
+500|34:0|H|Testeingabe ohne verwertbare Aussage.
+501|4:+,38:+|H|Ausdrückliche Zufriedenheit mit Beratung und eigenständigem Service; keine individuelle Unterstützung 1 behauptet.
+502|32:+|M|Passend als positive allgemeine Passung ohne weitere Details; keine Wertung aus KUZU abgeleitet.
+503|32:+,4:+,19:+,29:+,20:-,18:-|H|Allgemein zufrieden, kompetentes Personal, rasche Erstattung, informative Zeitschrift sowie unaufgeschlüsselte Abrechnung und kritisierte Übernahme getrennt belegt; allgemeiner Service 38 nicht zusätzlich.

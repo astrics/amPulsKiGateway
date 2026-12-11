@@ -162,7 +162,7 @@ def compact_result(saved):
         raise ValueError("Gateway returned mismatched or duplicate codes")
     result = {
         "codes": codes,
-        "review": bool(saved.get("needsReview") or saved.get("validationWarnings")),
+        "review": bool(saved.get("needsReview") or saved.get("validationWarnings") or not codes),
     }
     for field in ("processingMs", "analyzedAt", "candidateCodeIds", "validationWarnings"):
         if field in saved:
@@ -298,7 +298,7 @@ def lower_keys(value):
     return value
 
 
-def check_preflight(call, required_feedback_revision):
+def check_preflight(call, required_feedback_revision, expected_profile=None):
     print("LM-Studio-Vorgaben: Gemma 4 12B QAT, Kontext 16384, Max Concurrent Predictions 1, "
           "Thinking AUS (Template: enable_thinking = false), GPU-Offload 48, CPU-Threads 6, "
           "Eval Batch 2048, Physical Batch 512. Nach Änderung Modell entladen und neu laden.",
@@ -306,8 +306,11 @@ def check_preflight(call, required_feedback_revision):
     preview = call("/analysis/candidate-preview", {
         "projectId": 13, "text": "Der Kundenservice war freundlich."
     })
-    if any(preview.get(key) != value for key, value in PROFILE.items()):
-        raise ValueError("Active gateway is not the expected Gemma4_20Pilot configuration")
+    expected_profile = expected_profile or PROFILE
+    if any(preview.get(key) != value for key, value in expected_profile.items()):
+        raise ValueError("Gateway-Profil passt nicht zum angeforderten Lauf (Modell, Projekt, Kandidaten oder Tokenlimit)")
+    if expected_profile.get("allCandidates") and sorted(preview.get("candidateCodeIds", [])) != list(range(1, 39)):
+        raise ValueError("Der neue Lauf erfordert alle 38 Codes; Gateway-Profil Gemma4_December2026 prüfen")
     if required_feedback_revision is not None and preview.get("customerFeedbackRevision") != required_feedback_revision:
         raise ValueError("Transfer the updated gateway sources and restart Gemma4_20Pilot before this test")
     try:
@@ -326,7 +329,7 @@ def check_preflight(call, required_feedback_revision):
     return preview
 
 
-def classify(db, endpoint, rule_path, limit, prompt_key=False, required_feedback_revision=None):
+def classify(db, endpoint, rule_path, limit, prompt_key=False, required_feedback_revision=None, expected_profile=None, gateway_call=None):
     pending = db.execute("SELECT * FROM answers WHERE result IS NULL ORDER BY id LIMIT ?", (limit,)).fetchall()
     if not pending:
         print("All imported answers already have results")
@@ -348,8 +351,8 @@ def classify(db, endpoint, rule_path, limit, prompt_key=False, required_feedback
         db.execute("INSERT OR REPLACE INTO settings VALUES ('manual rules', ?)", (rule_hash,))
     print(f"Manual rules: {len(rules)} active from {rule_path.name} (SHA-256 {rule_hash})", flush=True)
     dashboard = db.execute("SELECT value FROM settings WHERE name='dashboard'").fetchone()[0]
-    call = gateway_client(endpoint, prompt_key)
-    preview = check_preflight(call, required_feedback_revision)
+    call = gateway_call or gateway_client(endpoint, prompt_key)
+    preview = check_preflight(call, required_feedback_revision, expected_profile)
     remember(db, "gateway prompt", preview["systemPromptSha256"])
     total = len(pending)
     saved_count = 0
@@ -360,7 +363,7 @@ def classify(db, endpoint, rule_path, limit, prompt_key=False, required_feedback
             try:
                 result = gateway_result(call, row, dashboard)
             except UnusableGatewayResult as error:
-                check_preflight(call, required_feedback_revision)
+                check_preflight(call, required_feedback_revision, expected_profile)
                 failures.append(str(error))
                 print(f"Fall bleibt offen: {error}", flush=True)
                 continue
@@ -422,7 +425,7 @@ def export_data(db, source, target):
         values[f"CSS_C{int(code):02}"] = {0: "Nicht vergeben", 1: "Vergeben"}
         values[f"CSS_S{int(code):02}"] = {value: label for label, value in SENTIMENT.items()}
     # Write beside the target so the verified file can be renamed atomically on Windows.
-    temporary = target.with_name(f".{target.stem}-{uuid.uuid4().hex}.sav")
+    temporary = target.with_name(f".css-export-{uuid.uuid4().hex}.sav")
     try:
         pyreadstat.write_sav(
             output, temporary, row_compress=True, file_label=metadata.file_label or "",
@@ -461,7 +464,7 @@ def file_sha256(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def process_inbox(db, root, endpoint, rules, seed, prompt_key=False):
+def process_inbox(db, root, endpoint, rules, seed, prompt_key=False, required_feedback_revision=None, expected_profile=None, gateway_call=None):
     inbox, done, outbox = (root / name for name in ("Inbox", "_done", "Outbox"))
     staging = root / ".export-staging"
     for directory in (inbox, done, outbox, staging):
@@ -487,7 +490,7 @@ def process_inbox(db, root, endpoint, rules, seed, prompt_key=False):
         return
 
     import_data(db, [source for source, *_ in pending], seed)
-    classify(db, endpoint, rules, -1, prompt_key)
+    classify(db, endpoint, rules, -1, prompt_key, required_feedback_revision, expected_profile, gateway_call)
     for source, digest, archive, output, receipt in pending:
         if file_sha256(source) != digest:
             raise ValueError(f"Source changed during processing: {source}")

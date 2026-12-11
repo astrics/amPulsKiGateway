@@ -91,6 +91,16 @@
         "DOTNET_ENVIRONMENT": "Gemma4_AllCodesPilot",
         "ASPNETCORE_ENVIRONMENT": "Gemma4_AllCodesPilot"
       }
+    },
+    "Gemma4_December2026": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://127.0.0.1:5000",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Gemma4_December2026",
+        "ASPNETCORE_ENVIRONMENT": "Gemma4_December2026"
+      }
     }
   }
 }

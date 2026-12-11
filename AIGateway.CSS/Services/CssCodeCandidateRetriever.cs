@@ -15,6 +15,7 @@ public sealed class CssCodeCandidateRetriever
     private readonly int _candidateLimit;
     private readonly Dictionary<int, int> _candidateLimitByProject;
     private readonly HashSet<int> _allCandidatesProjects;
+    private readonly HashSet<int> _stableAllCandidatesProjects;
     private readonly ILogger<CssCodeCandidateRetriever> _logger;
 
     public CssCodeCandidateRetriever(
@@ -36,6 +37,7 @@ public sealed class CssCodeCandidateRetriever
             .Where(entry => int.TryParse(entry.Key, out _) && int.TryParse(entry.Value, out _))
             .ToDictionary(entry => int.Parse(entry.Key), entry => Math.Clamp(int.Parse(entry.Value!), _initialCandidateCount, 20));
         _allCandidatesProjects = config.GetSection("CssCodebook:AllCandidatesProjects").Get<int[]>()?.ToHashSet() ?? [];
+        _stableAllCandidatesProjects = config.GetSection("CssCodebook:StableAllCandidatesProjects").Get<int[]>()?.ToHashSet() ?? [];
 
         _profiles = promptService.GetCodebookLabels()
             .Where(label => label.Number > 0)
@@ -122,8 +124,13 @@ public sealed class CssCodeCandidateRetriever
             .OrderByDescending(candidate => candidate.Score)
             .ThenBy(candidate => candidate.Profile.Label.Number).ToList();
         if (UsesAllCandidates(projectId))
+        {
             ranked.AddRange(scored.Where(candidate => !selected.ContainsKey(candidate.Profile.Label.Number))
                 .Select(candidate => new MutableCandidate(candidate.Profile, candidate.Score, candidate.MatchedTerms)));
+            // Stable full-code order also gives every request the same system prompt.
+            if (projectId is int id && _stableAllCandidatesProjects.Contains(id))
+                ranked = ranked.OrderBy(candidate => candidate.Profile.Label.Number).ToList();
+        }
         var result = ranked
             .Take(ResolveCandidateLimit(projectId))
             .Select(ToCandidate)
